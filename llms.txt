@@ -1,0 +1,34 @@
+# Voxify
+
+> Voxify (App Store name "Voice Changer - Voxify") is a voice changer app for iPhone and iPad by BeCaptain Studio. Record your voice, apply one of 14 effects and share it as a video or audio file; the Studio turns recordings into conversations with different voices, sound effects, background sounds and beats made in the app. Free with ads; Voxify Pro is a one-time purchase. No account. Audio is processed on the device.
+
+## Facts
+
+- App Store: https://apps.apple.com/app/id6760786758 (iOS 15.0 or later, iPhone and iPad). Current version 2.0.4.
+- App languages: English, Portuguese, Spanish, German, Japanese, Arabic.
+- Effects: Reverse, Chipmunk, Deep Voice, Robot, Echo, Alien, Demon, Whisper, Female Voice, Male Voice, Slowed + Reverb (Pro), Nightcore (Pro), Monster (Pro), Radio (Pro).
+- Female Voice and Male Voice adapt to the user's own voice. Effects keep the natural pace; only Slowed + Reverb and Nightcore change speed.
+- Free: 3 effects always free, 7 more after a short rewarded video; recordings up to 1 minute; Studio conversations of 2 lines, or up to 12 after a short video; the music maker is free.
+- Voxify Pro (one payment, no subscription; US$2.99 in the US, R$ 19,90 in Brazil, 2,99 EUR in Germany, 500 JPY in Japan): no ads, the 4 Pro voices, full Studio, recordings and imports up to 3 minutes.
+- Studio: answer yourself in another voice (up to 12 lines), 18 sounds to play after a line, background sounds (lo-fi, trap, funk, suspense, rain) that dip when someone talks, trim, undo, drafts save themselves, join saved recordings.
+- Music maker: start from funk, trap, lo-fi, pop, reggaeton or 8-bit and edit drums, bass, chords and melody on a step grid; every note fits the key.
+- Sharing: a vertical video with an animated waveform and the voice name as the title (TikTok, Reels, Stories, Shorts), or the audio file (WhatsApp, Telegram, iMessage).
+- Import: share a WhatsApp or Telegram voice message, or a Voice Memos recording, to Voxify to change its voice.
+- Privacy: no account; recordings are processed and stored on the device and never uploaded; the app uses Firebase Analytics, Crashlytics, Google AdMob (free version) and RevenueCat (purchases). Works offline.
+- Restore Pro on a new device: Settings > Restore Purchases, with the same Apple Account.
+- Android: not public yet.
+
+## Pages
+
+- [English](https://benunes01.github.io/voxify-site/): Record your voice, pick one of 14 effects like Robot, Chipmunk, Demon or Female Voice, and share it as a video. Free for iPhone and iPad, no account.
+- [Português](https://benunes01.github.io/voxify-site/pt-br/): Grave sua voz, escolha um de 14 efeitos como Robô, Chipmunk, Demônio ou Voz Feminina e compartilhe como vídeo. Grátis para iPhone e iPad, sem cadastro.
+- [Español](https://benunes01.github.io/voxify-site/es/): Graba tu voz, elige uno de 14 efectos como Robot, Chipmunk, Demonio o Voz Femenina y compártelo como video. Gratis para iPhone y iPad, sin registro.
+- [Deutsch](https://benunes01.github.io/voxify-site/de/): Nimm deine Stimme auf, wähle einen von 14 Effekten wie Roboter, Chipmunk, Dämon oder Frauenstimme und teile sie als Video. Kostenlos für iPhone und iPad, ohne Konto.
+- [日本語](https://benunes01.github.io/voxify-site/ja/): 録音して、ロボット、チップマンク、デーモン、女声など14種類のエフェクトから選ぶだけ。動画でシェアもできます。iPhone・iPad対応、無料、アカウント登録なし。
+- [العربية](https://benunes01.github.io/voxify-site/ar/): سجّل صوتك، واختر واحدًا من 14 مؤثرًا مثل روبوت وسنجاب وشيطان وصوت نسائي، وشاركه كفيديو. مجاني للآيفون والآيباد، بلا حساب.
+
+## Policies
+
+- [Privacy Policy](https://benunes01.github.io/voxify-site/privacy.html)
+- [Terms of Use](https://benunes01.github.io/voxify-site/terms.html)
+- Contact: becaptainstudio@gmail.com

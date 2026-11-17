@@ -1,0 +1,140 @@
+{
+  "lang": "de",
+  "htmlLang": "de",
+  "hreflang": "de",
+  "dir": "ltr",
+  "path": "de/",
+  "ogLocale": "de_DE",
+  "nativeName": "Deutsch",
+  "storeName": "Stimmenverzerrer - Voxify",
+  "storeSubtitle": "Lustige Effekte & Rekorder",
+  "title": "Stimmenverzerrer - Voxify: lustige Stimmeffekte fürs iPhone",
+  "ogTitle": "Voxify, der Stimmenverzerrer fürs iPhone",
+  "ogAlt": "Das Voxify-Symbol neben drei Bildschirmen der App: Effekte, Studio und Musikstudio",
+  "description": "Nimm deine Stimme auf, wähle einen von 14 Effekten wie Roboter, Chipmunk, Dämon oder Frauenstimme und teile sie als Video. Kostenlos für iPhone und iPad, ohne Konto.",
+  "h1Sub": "Stimmenverzerrer für iPhone und iPad",
+  "pitch": "Verändere deine Stimme mit einem Tipp und baue ganze Gespräche damit.",
+  "intro": "Aufnehmen, Effekt wählen, und deine Stimme ist nicht wiederzuerkennen. Die Effekte behalten dein natürliches Tempo: deine Stimme, verwandelt.",
+  "facts": "Kostenlos · iPhone und iPad · ohne Konto",
+  "heroAlt": "Der Startbildschirm von Voxify: Aufnahmetaste, Studio und Stimmeffekte",
+  "effects": {
+    "title": "14 Stimmeffekte",
+    "lead": "Frauenstimme und Männerstimme passen sich deiner eigenen Stimme an. Nur Slowed + Reverb und Nightcore ändern die Geschwindigkeit, ganz bewusst.",
+    "items": [
+      {"name": "Rückwärts", "desc": "Deine Stimme rückwärts"},
+      {"name": "Chipmunk", "desc": "Quietschig und hoch"},
+      {"name": "Tiefe Stimme", "desc": "Wie ein Kinotrailer-Sprecher"},
+      {"name": "Roboter", "desc": "Metallisch und futuristisch"},
+      {"name": "Echo", "desc": "Wiederholungen wie in einer Höhle"},
+      {"name": "Alien", "desc": "Außerirdisches Wabern"},
+      {"name": "Dämon", "desc": "Dunkel und tief"},
+      {"name": "Flüstern", "desc": "Weich und luftig"},
+      {"name": "Frauenstimme", "desc": "Die weibliche Version deiner Stimme"},
+      {"name": "Männerstimme", "desc": "Die männliche Version deiner Stimme"},
+      {"name": "Slowed + Reverb", "desc": "Der verträumte TikTok-Sound", "pro": true},
+      {"name": "Nightcore", "desc": "Schnell und hell", "pro": true},
+      {"name": "Monster", "desc": "Riesige, knurrende Kreatur", "pro": true},
+      {"name": "Funkgerät", "desc": "Knisterndes Walkie-Talkie", "pro": true}
+    ],
+    "note": "3 Effekte sind immer kostenlos, 7 weitere öffnen sich mit einem kurzen Video. Die 4 mit Pro markierten gehören zu Voxify Pro."
+  },
+  "studio": {
+    "title": "Studio",
+    "lead": "Mach aus einer Aufnahme eine Szene.",
+    "rows": [
+      {
+        "img": "studio",
+        "title": "Antworte dir selbst mit einer anderen Stimme",
+        "text": "Jeder Satz kann eine andere Figur sein. Nimm den nächsten Satz auf, wähle seine Stimme, und das Gespräch baut sich auf wie ein Chat. Danach teilst du alles als ein Video oder eine Audiodatei.",
+        "alt": "Ein Gespräch im Studio: Chipmunk und Tiefe Stimme wechseln sich ab, mit Lo-fi im Hintergrund"
+      },
+      {
+        "img": "sounds",
+        "title": "Ba dum tss nach dem Witz",
+        "text": "Setz einen Effekt hinter jeden Satz: Ba dum tss nach dem Witz, traurige Posaune, wenn's schiefgeht, ein Boom beim Plot Twist. 18 zur Auswahl. Darunter Lo-fi, Trap, Funk, Spannung oder Regen; der Sound wird von selbst leiser, wenn jemand spricht.",
+        "alt": "Auswahl des Effekts, der nach einem Satz spielt"
+      },
+      {
+        "img": "music",
+        "title": "Bau deinen Beat",
+        "text": "Starte mit Funk, Trap, Lo-fi, Pop, Reggaeton oder 8-bit und ändere Drums, Bass, Akkorde und Melodie Schritt für Schritt. Alle Töne passen zusammen, also klingt es gut, auch wenn du nie ein Instrument gespielt hast. Nutze ihn als Hintergrund eines Gesprächs.",
+        "alt": "Das Musikstudio: Drums, Bass, Akkorde und Melodie in einem Step-Raster"
+      },
+      {
+        "img": "trim",
+        "title": "Stille kürzen, alles rückgängig machen",
+        "text": "Kürze die Stille am Anfang und Ende, ändere eine Stimme, stell die Lautstärke ein, nimm neu auf oder ändere die Reihenfolge. Alles lässt sich rückgängig machen, und der Entwurf speichert sich selbst. Du kannst auch gespeicherte Aufnahmen verbinden, in der Reihenfolge, die du willst.",
+        "alt": "Eine Aufnahme kürzen, indem man die Ränder zieht"
+      }
+    ]
+  },
+  "share": {
+    "title": "Als Video teilen",
+    "text": "Voxify macht aus deiner Aufnahme ein Hochformat-Video mit animierter Wellenform und dem Namen der Stimme als Titel.",
+    "items": [
+      "Poste es auf TikTok, Reels, Stories und Shorts",
+      "Oder schick nur das Audio per WhatsApp, Telegram oder iMessage"
+    ],
+    "importTitle": "Die Stimme einer WhatsApp-Sprachnachricht ändern",
+    "importText": "Teile eine Sprachnachricht aus WhatsApp oder Telegram oder eine Sprachmemo mit Voxify und leg einen Effekt darauf. Ein kurzes Video holt jede Datei herein; mit Pro ohne Video, bis zu 3 Minuten.",
+    "videoLabel": "Ein mit Voxify gemachtes Video: Chipmunk und Tiefe Stimme"
+  },
+  "price": {
+    "title": "Kostenlos, oder einmal Pro",
+    "lead": "Kein Abo. Voxify Pro zahlst du einmal, und es gehört dir für immer.",
+    "freeTitle": "Kostenlos",
+    "free": [
+      "3 Effekte immer kostenlos, 7 weitere mit einem kurzen Video",
+      "Aufnahmen bis 1 Minute",
+      "Im Studio Gespräche mit 2 Sätzen; ein kurzes Video öffnet eins bis 12",
+      "Das Musikstudio: bau und speicher so viele Beats, wie du willst"
+    ],
+    "freeNote": "Werbung und die kurzen Videos halten die App kostenlos.",
+    "proPrice": "2,99 €, einmalig",
+    "pro": [
+      "Nie Werbung und keine Videos zum Anschauen",
+      "4 exklusive Stimmen: Slowed + Reverb, Nightcore, Monster, Funkgerät",
+      "Volles Studio: bis zu 12 Sätze, alle Sounds und Effekte",
+      "Bis zu 3 Minuten statt 1 aufnehmen",
+      "Audio ohne Videos importieren, bis zu 3 Minuten"
+    ],
+    "proNote": "Preis in Deutschland. Der App Store zeigt den Preis für dein Land."
+  },
+  "privacy": {
+    "title": "Deine Stimme bleibt auf deinem Handy",
+    "lead": "Voxify muss nicht wissen, wer du bist, um deine Stimme zu verändern.",
+    "items": [
+      {"title": "Kein Konto", "text": "Keine Anmeldung, keine E-Mail, kein Login."},
+      {"title": "Auf deinem iPhone verarbeitet", "text": "Jeder Effekt läuft auf dem Gerät und funktioniert offline. Eine Aufnahme verlässt es nur, wenn du sie teilst."},
+      {"title": "Was die App sendet", "text": "Anonyme Nutzungszahlen und Absturzberichte, damit Fehler behoben werden, und die Werbung der kostenlosen Version. Deine Aufnahmen gehören nie dazu."}
+    ],
+    "link": "Datenschutzerklärung lesen (auf Englisch)"
+  },
+  "faq": {
+    "title": "Fragen",
+    "items": [
+      {"q": "Ist Voxify kostenlos?", "a": "Ja. Die App ist kostenlos, 3 Effekte sind immer frei und 7 weitere öffnen sich mit einem kurzen Video. Voxify Pro ist eine einmalige Zahlung (2,99 € in Deutschland): keine Werbung, die 4 Pro-Stimmen, das volle Studio und Aufnahmen bis 3 Minuten. Es gibt kein Abo."},
+      {"q": "Schickt Voxify meine Stimme irgendwohin?", "a": "Nein. Jeder Effekt wird auf deinem iPhone verarbeitet, und die Aufnahme bleibt dort, bis du sie selbst teilst. Du brauchst kein Konto."},
+      {"q": "Kann ich die Stimme einer WhatsApp-Sprachnachricht ändern?", "a": "Ja. Teile die Sprachnachricht in WhatsApp oder Telegram und wähle Voxify; eine Sprachmemo funktioniert genauso. Ein kurzes Video holt jede Datei herein, oder Voxify Pro importiert bis zu 3 Minuten ohne Videos."},
+      {"q": "Wie poste ich es auf TikTok oder Instagram?", "a": "Tippe auf Video teilen. Voxify macht ein Hochformat-Video mit animierter Wellenform und dem Namen der Stimme als Titel, fertig für TikTok, Reels, Stories und Shorts. Audio senden schickt nur die Audiodatei."},
+      {"q": "Wie lang darf eine Aufnahme sein?", "a": "Bis 1 Minute, mit Voxify Pro bis 3 Minuten. Im Studio kann ein Gespräch bis zu 12 Sätze haben."},
+      {"q": "Funktioniert es offline?", "a": "Ja. Aufnehmen, die Effekte, das Studio und das Musikstudio funktionieren ohne Verbindung."},
+      {"q": "Welche Geräte und Sprachen?", "a": "iPhone und iPad ab iOS 15. Die App gibt es auf Deutsch, Englisch, Portugiesisch, Spanisch, Japanisch und Arabisch."},
+      {"q": "Ich habe Pro gekauft. Wie bekomme ich es auf ein neues iPhone?", "a": "Nutze denselben Apple Account, öffne Voxify, geh zu Einstellungen und tippe auf Käufe wiederherstellen."}
+    ]
+  },
+  "end": {
+    "title": "Voxify ist kostenlos im App Store",
+    "text": "Für iPhone und iPad ab iOS 15."
+  },
+  "hint": {"text": "Diese Seite gibt es auch auf Deutsch", "close": "Schließen"},
+  "ui": {
+    "skip": "Zum Inhalt springen",
+    "language": "Sprache",
+    "badgeAlt": "Laden im App Store",
+    "footerNav": "Website",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "trademark": "Apple, iPhone und iPad sind Marken der Apple Inc., die in den USA und weiteren Ländern und Regionen eingetragen sind. App Store ist eine Dienstleistungsmarke der Apple Inc."
+  }
+}

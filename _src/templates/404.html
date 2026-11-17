@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Page not found | Voxify</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0D0D1A">
+<meta name="color-scheme" content="dark">
+<link rel="icon" type="image/png" sizes="32x32" href="{{ root }}assets/img/icon-32.png">
+<link rel="stylesheet" href="{{ root }}assets/css/site.css?v={{ v }}">
+</head>
+<body>
+<header class="wrap top">
+  <a class="brand" href="{{ root }}"><img src="{{ root }}assets/img/icon-96.png" width="32" height="32" alt=""><span>Voxify</span></a>
+</header>
+<main class="wrap legal">
+  <h1>This page doesn't exist</h1>
+  <p class="meta">The link may be old. Voxify's page is in six languages:</p>
+  <ul>
+    {%- for l in langs %}
+    <li><a href="{{ l.href }}" lang="{{ l.htmlLang }}">{{ l.nativeName }}</a></li>
+    {%- endfor %}
+  </ul>
+</main>
+<footer class="foot">
+  <div class="wrap"><p>© {{ year }} BeCaptain Studio.</p></div>
+</footer>
+</body>
+</html>

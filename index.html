@@ -1,144 +1,456 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" dir="ltr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Voxify — Voice Changer & Effects</title>
-  <meta name="description" content="Transform your voice with 8 fun effects. Record, apply and share on TikTok, Reels and WhatsApp in seconds.">
-  <style>
-    :root {
-      --primary: #6C3FFF;
-      --primary-dark: #4A1FD6;
-      --secondary: #FF3F8E;
-      --bg-primary: #0D0D1A;
-      --bg-secondary: #1A1A2E;
-      --bg-card: #16162B;
-      --text-primary: #FFFFFF;
-      --text-secondary: #B3B3CC;
-      --text-tertiary: #666680;
-      --border: #2A2A45;
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Voice Changer - Voxify: funny voice effects for iPhone</title>
+<meta name="description" content="Record your voice, pick one of 14 effects like Robot, Chipmunk, Demon or Female Voice, and share it as a video. Free for iPhone and iPad, no account.">
+<link rel="canonical" href="https://benunes01.github.io/voxify-site/">
+<link rel="alternate" hreflang="en" href="https://benunes01.github.io/voxify-site/">
+<link rel="alternate" hreflang="pt-BR" href="https://benunes01.github.io/voxify-site/pt-br/">
+<link rel="alternate" hreflang="es" href="https://benunes01.github.io/voxify-site/es/">
+<link rel="alternate" hreflang="de" href="https://benunes01.github.io/voxify-site/de/">
+<link rel="alternate" hreflang="ja" href="https://benunes01.github.io/voxify-site/ja/">
+<link rel="alternate" hreflang="ar" href="https://benunes01.github.io/voxify-site/ar/">
+<link rel="alternate" hreflang="x-default" href="https://benunes01.github.io/voxify-site/">
+<meta name="apple-itunes-app" content="app-id=6760786758, affiliate-data=ct=website-en&amp;pt=128666146">
+<meta name="theme-color" content="#0D0D1A">
+<meta name="color-scheme" content="dark">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/icon-32.png">
+<link rel="apple-touch-icon" href="assets/img/icon-180.png">
+<link rel="preload" href="assets/fonts/rubik-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css?v=20261118">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Voxify">
+<meta property="og:title" content="Voxify, a voice changer for iPhone">
+<meta property="og:description" content="Record your voice, pick one of 14 effects like Robot, Chipmunk, Demon or Female Voice, and share it as a video. Free for iPhone and iPad, no account.">
+<meta property="og:url" content="https://benunes01.github.io/voxify-site/">
+<meta property="og:image" content="https://benunes01.github.io/voxify-site/assets/img/en/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Voxify app icon next to three of its screens: effects, Studio and music maker">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="ar_AR">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://benunes01.github.io/voxify-site/#org",
+   "name": "BeCaptain Studio",
+   "url": "https://benunes01.github.io/voxify-site/",
+   "email": "becaptainstudio@gmail.com",
+   "logo": "https://benunes01.github.io/voxify-site/assets/img/icon-512.png"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://benunes01.github.io/voxify-site/#website",
+   "url": "https://benunes01.github.io/voxify-site/",
+   "name": "Voxify",
+   "inLanguage": [
+    "en",
+    "pt-BR",
+    "es",
+    "de",
+    "ja",
+    "ar"
+   ],
+   "publisher": {
+    "@id": "https://benunes01.github.io/voxify-site/#org"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://benunes01.github.io/voxify-site/#page",
+   "url": "https://benunes01.github.io/voxify-site/",
+   "name": "Voice Changer - Voxify: funny voice effects for iPhone",
+   "description": "Record your voice, pick one of 14 effects like Robot, Chipmunk, Demon or Female Voice, and share it as a video. Free for iPhone and iPad, no account.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://benunes01.github.io/voxify-site/#website"
+   },
+   "about": {
+    "@id": "https://benunes01.github.io/voxify-site/#app"
+   },
+   "primaryImageOfPage": "https://benunes01.github.io/voxify-site/assets/img/en/og.jpg",
+   "dateModified": "2026-11-18"
+  },
+  {
+   "@type": "MobileApplication",
+   "@id": "https://benunes01.github.io/voxify-site/#app",
+   "name": "Voxify",
+   "alternateName": "Voice Changer - Voxify",
+   "description": "Change your voice in one tap, then build whole conversations with it. Record, pick an effect and your voice is unrecognizable. Effects keep your natural pace: it's your voice, transformed.",
+   "url": "https://benunes01.github.io/voxify-site/",
+   "sameAs": "https://apps.apple.com/app/id6760786758",
+   "image": "https://benunes01.github.io/voxify-site/assets/img/icon-512.png",
+   "screenshot": [
+    "https://benunes01.github.io/voxify-site/assets/img/en/effects.webp",
+    "https://benunes01.github.io/voxify-site/assets/img/en/studio.webp",
+    "https://benunes01.github.io/voxify-site/assets/img/en/sounds.webp",
+    "https://benunes01.github.io/voxify-site/assets/img/en/music.webp",
+    "https://benunes01.github.io/voxify-site/assets/img/en/trim.webp"
+   ],
+   "operatingSystem": "iOS 15.0 or later",
+   "applicationCategory": "MultimediaApplication",
+   "applicationSubCategory": "Voice changer for iPhone and iPad",
+   "inLanguage": [
+    "en",
+    "pt",
+    "es",
+    "de",
+    "ja",
+    "ar"
+   ],
+   "softwareVersion": "2.0.4",
+   "installUrl": "https://apps.apple.com/app/id6760786758",
+   "downloadUrl": "https://apps.apple.com/app/id6760786758",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://apps.apple.com/app/id6760786758"
+   },
+   "featureList": [
+    "Reverse",
+    "Chipmunk",
+    "Deep Voice",
+    "Robot",
+    "Echo",
+    "Alien",
+    "Demon",
+    "Whisper",
+    "Female Voice",
+    "Male Voice",
+    "Slowed + Reverb",
+    "Nightcore",
+    "Monster",
+    "Radio",
+    "Answer yourself in another voice",
+    "A rimshot after the joke",
+    "Make your own beat",
+    "Cut the silence, undo anything",
+    "Share it as a video"
+   ],
+   "publisher": {
+    "@id": "https://benunes01.github.io/voxify-site/#org"
+   },
+   "author": {
+    "@id": "https://benunes01.github.io/voxify-site/#org"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://benunes01.github.io/voxify-site/#faq",
+   "inLanguage": "en",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is Voxify free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The app is free to download, 3 effects are always free and 7 more open with a short video. Voxify Pro is a single payment (US$2.99 in the US) that removes the ads, adds the 4 Pro voices and the full Studio, and records up to 3 minutes. There is no subscription."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Voxify send my voice anywhere?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Every effect is processed on your iPhone, and a recording stays there until you share it yourself. You don't need an account."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I change the voice of a WhatsApp voice message?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. In WhatsApp or Telegram, share the voice message and choose Voxify; a Voice Memos recording works the same way. A short video brings each file in, or Voxify Pro imports up to 3 minutes with no videos."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I post it on TikTok or Instagram?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tap Share video. Voxify makes a vertical video with an animated waveform and the voice name as the title, ready for TikTok, Reels, Stories and Shorts. Send audio sends just the audio file."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long can a recording be?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Up to 1 minute, or 3 minutes with Voxify Pro. In the Studio, a conversation can have up to 12 lines."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it work offline?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Recording, the effects, the Studio and the music maker all work without a connection."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which devices and languages?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "iPhone and iPad with iOS 15 or later. The app is in English, Portuguese, Spanish, German, Japanese and Arabic."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "I bought Pro. How do I get it on a new iPhone?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Use the same Apple Account, open Voxify, go to Settings and tap Restore Purchases."
+     }
     }
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      background: var(--bg-primary);
-      color: var(--text-primary);
-      line-height: 1.6;
-      min-height: 100vh;
-    }
-    .container { max-width: 720px; margin: 0 auto; padding: 0 24px; }
-    header {
-      padding: 48px 0 32px;
-      text-align: center;
-    }
-    header h1 {
-      font-size: 48px;
-      font-weight: 800;
-      background: linear-gradient(135deg, var(--primary), var(--secondary));
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
-    header p {
-      color: var(--text-secondary);
-      font-size: 18px;
-      margin-top: 8px;
-    }
-    .hero {
-      text-align: center;
-      padding: 40px 0;
-    }
-    .hero h2 {
-      font-size: 28px;
-      font-weight: 700;
-      margin-bottom: 16px;
-    }
-    .hero p {
-      color: var(--text-secondary);
-      font-size: 16px;
-      max-width: 540px;
-      margin: 0 auto;
-    }
-    .features {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 16px;
-      padding: 32px 0;
-    }
-    @media (max-width: 480px) { .features { grid-template-columns: 1fr; } }
-    .feature-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 24px;
-    }
-    .feature-card .icon { font-size: 32px; margin-bottom: 12px; }
-    .feature-card h3 { font-size: 16px; font-weight: 600; margin-bottom: 4px; }
-    .feature-card p { color: var(--text-secondary); font-size: 14px; }
-    .links {
-      text-align: center;
-      padding: 48px 0;
-      border-top: 1px solid var(--border);
-    }
-    .links a {
-      color: var(--text-secondary);
-      text-decoration: none;
-      margin: 0 16px;
-      font-size: 14px;
-      transition: color 0.2s;
-    }
-    .links a:hover { color: var(--primary); }
-    footer {
-      text-align: center;
-      padding: 24px 0;
-      color: var(--text-tertiary);
-      font-size: 12px;
-    }
-  </style>
+   ]
+  }
+ ]
+}</script>
 </head>
 <body>
-  <div class="container">
-    <header>
-      <h1>Voxify</h1>
-      <p>Voice Changer & Effects</p>
-    </header>
+<a class="skip" href="#main">Skip to content</a>
+<div class="hint" id="hint" hidden></div>
+<header class="wrap top">
+  <a class="brand" href="./" aria-label="Voxify"><img src="assets/img/icon-96.png" width="32" height="32" alt=""><span>Voxify</span></a>
+  <details class="lang">
+    <summary aria-label="Language: English"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>English</summary>
+    <ul>
+      <li><a href="./" hreflang="en" lang="en" data-lang="en" aria-current="page">English</a></li>
+      <li><a href="pt-br/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português</a></li>
+      <li><a href="es/" hreflang="es" lang="es" data-lang="es">Español</a></li>
+      <li><a href="de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+      <li><a href="ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+      <li><a href="ar/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+    </ul>
+  </details>
+</header>
 
-    <section class="hero">
-      <h2>Transform your voice in seconds</h2>
-      <p>Record your voice, apply fun effects like Robot, Chipmunk, Demon and more, then share directly to TikTok, Reels and WhatsApp.</p>
-    </section>
+<main id="main">
+  <section class="wrap hero">
+    <div>
+      <h1><span class="wordmark">Voxify</span><span class="h1-sub">Voice changer for iPhone and iPad</span></h1>
+      <p class="pitch">Change your voice in one tap, then build whole conversations with it.</p>
+      <p class="intro">Record, pick an effect and your voice is unrecognizable. Effects keep your natural pace: it&#39;s your voice, transformed.</p>
+      <div class="get">
+        <a class="store" href="https://apps.apple.com/app/id6760786758?pt=128666146&amp;ct=website-en"><img src="assets/img/badges/app-store-en.svg" alt="Download on the App Store" width="162" height="54"></a>
+        <p class="facts">Free · iPhone and iPad · no account</p>
+      </div>
+    </div>
+    <figure class="phone"><img src="assets/img/en/effects.webp" width="720" height="1439" alt="Voxify&#39;s home screen: the record button, the Studio and the voice effects" fetchpriority="high"></figure>
+  </section>
 
-    <section class="features">
-      <div class="feature-card">
-        <div class="icon">&#127908;</div>
-        <h3>One-Tap Recording</h3>
-        <p>Record your voice instantly. No setup, no sign-up required.</p>
-      </div>
-      <div class="feature-card">
-        <div class="icon">&#9889;</div>
-        <h3>8 Voice Effects</h3>
-        <p>Reverse, Chipmunk, Deep Voice, Robot, Echo, Alien, Demon & Whisper.</p>
-      </div>
-      <div class="feature-card">
-        <div class="icon">&#128640;</div>
-        <h3>Instant Processing</h3>
-        <p>Effects are applied locally on your device in milliseconds.</p>
-      </div>
-      <div class="feature-card">
-        <div class="icon">&#128229;</div>
-        <h3>Share Everywhere</h3>
-        <p>Share your creations to TikTok, Instagram, WhatsApp and more.</p>
-      </div>
-    </section>
+  <section class="section" id="effects" aria-labelledby="effects-title">
+    <div class="wrap">
+      <h2 id="effects-title">14 voice effects</h2>
+      <p class="lead">Female Voice and Male Voice adapt to your own voice. Only Slowed + Reverb and Nightcore change the speed, on purpose.</p>
+      <ul class="fx">
+        <li><span class="fx-name">Reverse</span><span class="fx-desc">Your voice backwards</span></li>
+        <li><span class="fx-name">Chipmunk</span><span class="fx-desc">Squeaky and high</span></li>
+        <li><span class="fx-name">Deep Voice</span><span class="fx-desc">Movie-trailer narrator</span></li>
+        <li><span class="fx-name">Robot</span><span class="fx-desc">Metallic and futuristic</span></li>
+        <li><span class="fx-name">Echo</span><span class="fx-desc">Cavernous repeats</span></li>
+        <li><span class="fx-name">Alien</span><span class="fx-desc">Otherworldly wobble</span></li>
+        <li><span class="fx-name">Demon</span><span class="fx-desc">Dark and low</span></li>
+        <li><span class="fx-name">Whisper</span><span class="fx-desc">Soft and airy</span></li>
+        <li><span class="fx-name">Female Voice</span><span class="fx-desc">The feminine version of your voice</span></li>
+        <li><span class="fx-name">Male Voice</span><span class="fx-desc">The masculine version of your voice</span></li>
+        <li><span class="fx-name">Slowed + Reverb <span class="tag">Pro</span></span><span class="fx-desc">The dreamy TikTok sound</span></li>
+        <li><span class="fx-name">Nightcore <span class="tag">Pro</span></span><span class="fx-desc">Fast and bright</span></li>
+        <li><span class="fx-name">Monster <span class="tag">Pro</span></span><span class="fx-desc">Huge, growling creature</span></li>
+        <li><span class="fx-name">Radio <span class="tag">Pro</span></span><span class="fx-desc">Crackly walkie-talkie</span></li>
+      </ul>
+      <p class="note">3 effects are always free and 7 more open with a short video. The 4 marked Pro come with Voxify Pro.</p>
+    </div>
+  </section>
 
-    <section class="links">
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="terms.html">Terms of Service</a>
-    </section>
+  <section class="section" id="studio" aria-labelledby="studio-title">
+    <div class="wrap">
+      <h2 id="studio-title">Studio</h2>
+      <p class="lead">Turn one recording into a scene.</p>
+      <div class="rows">
+        <div class="row">
+          <div class="row-text">
+            <h3>Answer yourself in another voice</h3>
+            <p>Each line can be a different character. Record the next line, pick its voice, and the conversation builds up like a chat. Then share the whole thing as one video or audio file.</p>
+          </div>
+          <figure class="phone"><img src="assets/img/en/studio.webp" width="720" height="1439" alt="A Studio conversation: Chipmunk and Deep Voice take turns, with lo-fi in the background" loading="lazy" decoding="async"></figure>
+        </div>
+        <div class="row">
+          <div class="row-text">
+            <h3>A rimshot after the joke</h3>
+            <p>Put a sound after any line: a rimshot after the joke, a sad trombone when it goes wrong, a boom for the plot twist. 18 to pick from. Underneath, add lo-fi, trap, funk, suspense or rain; it dips on its own when someone talks.</p>
+          </div>
+          <figure class="phone"><img src="assets/img/en/sounds.webp" width="720" height="1439" alt="Picking the sound that plays after a line" loading="lazy" decoding="async"></figure>
+        </div>
+        <div class="row">
+          <div class="row-text">
+            <h3>Make your own beat</h3>
+            <p>Start from funk, trap, lo-fi, pop, reggaeton or 8-bit, then change the drums, bass, chords and melody step by step. Every note fits, so it sounds good even if you never played music. Use it as the background of a conversation.</p>
+          </div>
+          <figure class="phone"><img src="assets/img/en/music.webp" width="720" height="1439" alt="The music maker: drums, bass, chords and melody on a step grid" loading="lazy" decoding="async"></figure>
+        </div>
+        <div class="row">
+          <div class="row-text">
+            <h3>Cut the silence, undo anything</h3>
+            <p>Trim the silence at the start and end, change a voice, set the volume, re-record or reorder lines. Undo is always there and your draft saves itself. You can also join recordings you already saved, in the order you want.</p>
+          </div>
+          <figure class="phone"><img src="assets/img/en/trim.webp" width="720" height="1439" alt="Trimming a recording by dragging the edges" loading="lazy" decoding="async"></figure>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <footer>
-      &copy; 2026 BeCaptainStudio. All rights reserved.
-    </footer>
+  <section class="section" id="share" aria-labelledby="share-title">
+    <div class="wrap">
+      <div class="row">
+        <div class="row-text">
+          <h2 id="share-title">Share it as a video</h2>
+          <p>Voxify turns your recording into a vertical video with an animated waveform and the voice name as the title.</p>
+          <ul>
+            <li>Post it to TikTok, Reels, Stories and Shorts</li>
+            <li>Or send just the audio on WhatsApp, Telegram or iMessage</li>
+          </ul>
+          <h3 class="minor">Change the voice of a WhatsApp audio</h3>
+          <p>Share a WhatsApp or Telegram voice message, or a Voice Memos recording, to Voxify and put any effect on it. A short video brings each file in; with Pro there&#39;s no video, up to 3 minutes.</p>
+        </div>
+        <figure class="phone"><video src="assets/video/share-en.mp4" poster="assets/img/en/share.webp" width="540" height="960" muted loop playsinline autoplay preload="metadata" aria-label="A video made with Voxify: Chipmunk and Deep Voice"></video></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="price" aria-labelledby="price-title">
+    <div class="wrap">
+      <h2 id="price-title">Free, or Pro once</h2>
+      <p class="lead">No subscription. Voxify Pro is one payment and it&#39;s yours for good.</p>
+      <div class="plans">
+        <div class="plan">
+          <h3>Free</h3>
+          <ul>
+            <li>3 effects always free, 7 more with a short video</li>
+            <li>Recordings up to 1 minute</li>
+            <li>Studio conversations of 2 lines; a short video opens one up to 12</li>
+            <li>The music maker: make and save as many beats as you like</li>
+          </ul>
+          <p class="note">Ads and the short videos are what keep it free.</p>
+        </div>
+        <div class="plan plan--pro">
+          <h3>Voxify Pro <span class="price">US$2.99 once</span></h3>
+          <ul>
+            <li>No ads, ever, and no videos to watch</li>
+            <li>4 exclusive voices: Slowed + Reverb, Nightcore, Monster, Radio</li>
+            <li>Full Studio: up to 12 lines, every sound and effect</li>
+            <li>Record up to 3 minutes instead of 1</li>
+            <li>Import audio with no videos, up to 3 minutes</li>
+          </ul>
+          <p class="note">Price in the US. The App Store shows the price for your country.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="privacy" aria-labelledby="privacy-title">
+    <div class="wrap private">
+      <div>
+        <h2 id="privacy-title">Your voice stays on your phone</h2>
+        <p class="lead">Voxify doesn&#39;t need to know who you are to change your voice.</p>
+      </div>
+      <div>
+        <ul>
+          <li><strong>No account</strong><span>No sign-up, no email, nothing to log in to.</span></li>
+          <li><strong>Processed on your iPhone</strong><span>Every effect runs on the device and works offline. A recording leaves only when you share it.</span></li>
+          <li><strong>What the app does send</strong><span>Anonymous usage counts and crash reports, so bugs get fixed, and the ads in the free version. Your recordings are never part of it.</span></li>
+        </ul>
+        <p class="note"><a href="privacy.html">Read the privacy policy</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <h2 id="faq-title">Questions</h2>
+      <div class="faq">
+        <details open>
+          <summary>Is Voxify free?</summary>
+          <p>Yes. The app is free to download, 3 effects are always free and 7 more open with a short video. Voxify Pro is a single payment (US$2.99 in the US) that removes the ads, adds the 4 Pro voices and the full Studio, and records up to 3 minutes. There is no subscription.</p>
+        </details>
+        <details>
+          <summary>Does Voxify send my voice anywhere?</summary>
+          <p>No. Every effect is processed on your iPhone, and a recording stays there until you share it yourself. You don&#39;t need an account.</p>
+        </details>
+        <details>
+          <summary>Can I change the voice of a WhatsApp voice message?</summary>
+          <p>Yes. In WhatsApp or Telegram, share the voice message and choose Voxify; a Voice Memos recording works the same way. A short video brings each file in, or Voxify Pro imports up to 3 minutes with no videos.</p>
+        </details>
+        <details>
+          <summary>How do I post it on TikTok or Instagram?</summary>
+          <p>Tap Share video. Voxify makes a vertical video with an animated waveform and the voice name as the title, ready for TikTok, Reels, Stories and Shorts. Send audio sends just the audio file.</p>
+        </details>
+        <details>
+          <summary>How long can a recording be?</summary>
+          <p>Up to 1 minute, or 3 minutes with Voxify Pro. In the Studio, a conversation can have up to 12 lines.</p>
+        </details>
+        <details>
+          <summary>Does it work offline?</summary>
+          <p>Yes. Recording, the effects, the Studio and the music maker all work without a connection.</p>
+        </details>
+        <details>
+          <summary>Which devices and languages?</summary>
+          <p>iPhone and iPad with iOS 15 or later. The app is in English, Portuguese, Spanish, German, Japanese and Arabic.</p>
+        </details>
+        <details>
+          <summary>I bought Pro. How do I get it on a new iPhone?</summary>
+          <p>Use the same Apple Account, open Voxify, go to Settings and tap Restore Purchases.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap end">
+      <img class="icon" src="assets/img/icon-180.png" width="88" height="88" alt="" loading="lazy">
+      <h2>Voxify is free on the App Store</h2>
+      <p>For iPhone and iPad with iOS 15 or later.</p>
+      <a class="store" href="https://apps.apple.com/app/id6760786758?pt=128666146&amp;ct=website-en"><img src="assets/img/badges/app-store-en.svg" alt="Download on the App Store" width="162" height="54" loading="lazy"></a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <nav aria-label="Site">
+      <ul>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms of Use</a></li>
+        <li><a href="mailto:becaptainstudio@gmail.com">becaptainstudio@gmail.com</a></li>
+      </ul>
+    </nav>
+    <nav class="langs" aria-label="Language">
+      <ul>
+        <li><a href="./" hreflang="en" lang="en" data-lang="en" aria-current="page">English</a></li>
+        <li><a href="pt-br/" hreflang="pt-BR" lang="pt-BR" data-lang="pt-br">Português</a></li>
+        <li><a href="es/" hreflang="es" lang="es" data-lang="es">Español</a></li>
+        <li><a href="de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+        <li><a href="ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+        <li><a href="ar/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li>
+      </ul>
+    </nav>
+    <p>© 2026 BeCaptain Studio. Apple, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc.</p>
   </div>
+</footer>
+<script>window.VOXIFY_HINTS = {"pt-br": {"href": "pt-br/", "text": "Esta página também está em português", "lang": "pt-BR", "code": "pt-br", "close": "Fechar"}, "es": {"href": "es/", "text": "Esta página también está en español", "lang": "es", "code": "es", "close": "Cerrar"}, "de": {"href": "de/", "text": "Diese Seite gibt es auch auf Deutsch", "lang": "de", "code": "de", "close": "Schließen"}, "ja": {"href": "ja/", "text": "このページは日本語でも読めます", "lang": "ja", "code": "ja", "close": "閉じる"}, "ar": {"href": "ar/", "text": "هذه الصفحة متوفرة بالعربية أيضًا", "lang": "ar", "code": "ar", "close": "إغلاق"}};</script>
+<script src="assets/js/site.js?v=20261118" defer></script>
 </body>
 </html>
