@@ -114,6 +114,19 @@
       }
     ]
   },
+  "memes": {
+    "title": "Memes com a sua voz",
+    "text": "Escolha uma cena pronta e sua voz entra nela, com som e animação. São 18 cenas, todas grátis.",
+    "items": [
+      "Plantão urgente, Trailer dramático, Narração de gol, Anúncio de aeroporto e outras",
+      "Grave na hora e escolha a voz, ou use uma gravação ou uma batida que você salvou",
+      "Escreva a manchete, o título ou o nome que aparece na cena",
+      "Compartilhe como vídeo ou mande só o áudio"
+    ],
+    "videoTitle": "Seu vídeo",
+    "videoText": "Escolha um vídeo do seu celular e mude a voz, duble ou coloque um áudio nele. Tudo fica no aparelho.",
+    "videoLabel": "Um meme feito com o Voxify: Plantão urgente"
+  },
   "share": {
     "title": "Compartilhe como vídeo",
     "text": "O Voxify transforma sua gravação num vídeo vertical, com uma onda animada e o nome da voz como título.",
@@ -133,7 +146,8 @@
       "3 efeitos sempre grátis e mais 7 com um vídeo curto",
       "Gravações de até 1 minuto",
       "No Estúdio, conversas de 2 falas; um vídeo curto libera até 12",
-      "O estúdio de música: crie e salve quantas batidas quiser"
+      "O estúdio de música: crie e salve quantas batidas quiser",
+      "Memes: as 18 cenas e Seu vídeo"
     ],
     "freeNote": "Os anúncios e os vídeos curtos são o que mantêm o app grátis.",
     "proPrice": "R$ 19,90, uma vez",
@@ -185,12 +199,16 @@
         "a": "Toque em Compartilhar vídeo. O Voxify cria um vídeo vertical com uma onda animada e o nome da voz como título, pronto para TikTok, Reels, Stories e Shorts. Mandar áudio envia só o arquivo de áudio."
       },
       {
+        "q": "Dá para fazer meme com a minha voz?",
+        "a": "Sim. Toque em Memes, escolha uma das 18 cenas, como Plantão urgente ou Narração de gol, e grave na hora ou use uma gravação salva. Escreva a manchete ou o nome da cena e compartilhe como vídeo ou áudio. As cenas são grátis. Em Seu vídeo, você muda a voz de um vídeo do seu celular."
+      },
+      {
         "q": "Qual o tamanho máximo de uma gravação?",
         "a": "Até 1 minuto, ou 3 minutos com o Voxify Pro. No Estúdio, uma conversa pode ter até 12 falas."
       },
       {
         "q": "Funciona sem internet?",
-        "a": "Sim. Gravar, os efeitos, o Estúdio e o estúdio de música funcionam sem conexão."
+        "a": "Sim. Gravar, os efeitos, o Estúdio, os Memes e o estúdio de música funcionam sem conexão."
       },
       {
         "q": "Em quais aparelhos e idiomas?",

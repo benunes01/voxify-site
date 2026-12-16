@@ -29,7 +29,7 @@ APP = {
     "id": "6760786758",
     "pt": "128666146",  # App Store Connect provider token for campaign links
     "email": "becaptainstudio@gmail.com",
-    "version": "2.0.4",
+    "version": "2.0.7",
     "minOs": "15.0",
     "languages": ["en", "pt", "es", "de", "ja", "ar"],
 }
@@ -62,7 +62,10 @@ def svg_size(path: Path) -> dict[str, int]:
 def jsonld(c: dict, url: str, shots: list[str]) -> Markup:
     org = BASE + "#org"
     app = url + "#app"
-    features = [e["name"] for e in c["effects"]["items"]] + [r["title"] for r in c["studio"]["rows"]] + [c["share"]["title"]]
+    features = [e["name"] for e in c["effects"]["items"]] + [r["title"] for r in c["studio"]["rows"]]
+    if c.get("memes"):
+        features += [c["memes"]["title"], c["memes"]["videoTitle"]]
+    features.append(c["share"]["title"])
     graph = [
         {
             "@type": "Organization",
@@ -158,12 +161,15 @@ def main() -> None:
         }
         with Image.open(SITE / f"assets/img/{lang}/effects.webp") as im:
             shot = {"w": im.width, "h": im.height}
+        meme_video = (SITE / f"assets/video/meme-{lang}.mp4").exists()
         shots = [BASE + f"assets/img/{lang}/{n}.webp" for n in ("effects", "studio", "sounds", "music", "trim")]
+        if meme_video:
+            shots.append(BASE + f"assets/img/{lang}/meme.webp")
         html = page.render(
             c=c, url=url, base=BASE, root=root, langs=langs, app=APP, v=VERSION, year=year,
             campaign=f"website-{lang}", store=store_url(f"website-{lang}"),
             badge=svg_size(SITE / f"assets/img/badges/app-store-{lang}.svg"),
-            shot=shot, video=(SITE / f"assets/video/share-{lang}.mp4").exists(),
+            shot=shot, video=(SITE / f"assets/video/share-{lang}.mp4").exists(), meme_video=meme_video,
             jsonld=jsonld(c, url, shots),
             hints=Markup(json.dumps(hints, ensure_ascii=False).replace("</", "<\\/")),
         )
@@ -214,7 +220,8 @@ def main() -> None:
         "",
         f"> Voxify (App Store name \"{en['storeName']}\") is a voice changer app for iPhone and iPad by BeCaptain Studio. "
         "Record your voice, apply one of 14 effects and share it as a video or audio file; the Studio turns recordings "
-        "into conversations with different voices, sound effects, background sounds and beats made in the app. "
+        "into conversations with different voices, sound effects, background sounds and beats made in the app, "
+        "and Memes puts the voice into 18 ready scenes. "
         "Free with ads; Voxify Pro is a one-time purchase. No account. Audio is processed on the device.",
         "",
         "## Facts",
@@ -227,6 +234,13 @@ def main() -> None:
         "- Voxify Pro (one payment, no subscription; US$2.99 in the US, R$ 19,90 in Brazil, 2,99 EUR in Germany, 500 JPY in Japan): no ads, the 4 Pro voices, full Studio, recordings and imports up to 3 minutes.",
         "- Studio: answer yourself in another voice (up to 12 lines), 18 sounds to play after a line, background sounds (lo-fi, trap, funk, suspense, rain) that dip when someone talks, trim, undo, drafts save themselves, join saved recordings.",
         "- Music maker: start from funk, trap, lo-fi, pop, reggaeton or 8-bit and edit drums, bass, chords and melody on a step grid; every note fits the key.",
+        "- Memes: 18 ready scenes the voice goes into, with sound and animation: Breaking news, Incoming call, "
+        "Leaked audio, Good morning, Birthday, Friday, POV caption, Blown-out sound, Dramatic trailer, Airport "
+        "announcement, Goal commentary, And the winner is, Nature documentary, Horror, Game over, Weather forecast, "
+        "Next episode, Loudspeaker car. Record up to 30 seconds and pick the voice, or use a saved recording or beat; "
+        "write the headline or name on the scene; share as a video or audio. All scenes are free; the voices keep "
+        "their usual free, video and Pro rules.",
+        "- Your video (in Memes): pick a video from the phone and change its voice, dub it or add audio, up to 60 seconds of it. It stays on the device.",
         "- Sharing: a vertical video with an animated waveform and the voice name as the title (TikTok, Reels, Stories, Shorts), or the audio file (WhatsApp, Telegram, iMessage).",
         "- Import: share a WhatsApp or Telegram voice message, or a Voice Memos recording, to Voxify to change its voice.",
         "- Privacy: no account; recordings are processed and stored on the device and never uploaded; the app uses Firebase Analytics, Crashlytics, Google AdMob (free version) and RevenueCat (purchases). Works offline.",

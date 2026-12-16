@@ -19,7 +19,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/icon-32.png">
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="preload" href="../assets/fonts/rubik-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/site.css?v=20261118">
+<link rel="stylesheet" href="../assets/css/site.css?v=20261216">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Voxify">
 <meta property="og:title" content="Voxify, der Stimmenverzerrer fürs iPhone">
@@ -78,7 +78,7 @@
     "@id": "https://benunes01.github.io/voxify-site/de/#app"
    },
    "primaryImageOfPage": "https://benunes01.github.io/voxify-site/assets/img/de/og.jpg",
-   "dateModified": "2026-11-18"
+   "dateModified": "2026-12-16"
   },
   {
    "@type": "MobileApplication",
@@ -94,7 +94,8 @@
     "https://benunes01.github.io/voxify-site/assets/img/de/studio.webp",
     "https://benunes01.github.io/voxify-site/assets/img/de/sounds.webp",
     "https://benunes01.github.io/voxify-site/assets/img/de/music.webp",
-    "https://benunes01.github.io/voxify-site/assets/img/de/trim.webp"
+    "https://benunes01.github.io/voxify-site/assets/img/de/trim.webp",
+    "https://benunes01.github.io/voxify-site/assets/img/de/meme.webp"
    ],
    "operatingSystem": "iOS 15.0 or later",
    "applicationCategory": "MultimediaApplication",
@@ -107,7 +108,7 @@
     "ja",
     "ar"
    ],
-   "softwareVersion": "2.0.4",
+   "softwareVersion": "2.0.7",
    "installUrl": "https://apps.apple.com/app/id6760786758",
    "downloadUrl": "https://apps.apple.com/app/id6760786758",
    "isAccessibleForFree": true,
@@ -137,6 +138,8 @@
     "Ba dum tss nach dem Witz",
     "Bau deinen Beat",
     "Stille kürzen, alles rückgängig machen",
+    "Memes mit deiner Stimme",
+    "Dein Video",
     "Als Video teilen"
    ],
    "publisher": {
@@ -185,6 +188,14 @@
     },
     {
      "@type": "Question",
+     "name": "Kann ich ein Meme mit meiner Stimme machen?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ja. Tippe auf Memes, wähle eine der 18 Szenen, etwa Eilmeldung oder Torjubel, und nimm jetzt auf oder nutze eine gespeicherte Aufnahme. Schreib die Schlagzeile oder den Namen in die Szene und teile sie als Video oder Audio. Die Szenen sind kostenlos. Unter Dein Video änderst du die Stimme in einem Video von deinem Handy."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "Wie lang darf eine Aufnahme sein?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -196,7 +207,7 @@
      "name": "Funktioniert es offline?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Ja. Aufnehmen, die Effekte, das Studio und das Musikstudio funktionieren ohne Verbindung."
+      "text": "Ja. Aufnehmen, die Effekte, das Studio, die Memes und das Musikstudio funktionieren ohne Verbindung."
      }
     },
     {
@@ -312,6 +323,25 @@
       </div>
     </div>
   </section>
+  <section class="section" id="memes" aria-labelledby="memes-title">
+    <div class="wrap">
+      <div class="row row--flip">
+        <div class="row-text">
+          <h2 id="memes-title">Memes mit deiner Stimme</h2>
+          <p>Wähle eine fertige Szene, und deine Stimme kommt hinein, mit Sound und Animation. Es gibt 18 Szenen, alle kostenlos.</p>
+          <ul>
+            <li>Eilmeldung, Dramatischer Trailer, Torjubel, Flughafendurchsage und mehr</li>
+            <li>Nimm jetzt auf und wähle die Stimme, oder nutze eine gespeicherte Aufnahme oder einen Beat</li>
+            <li>Schreib die Schlagzeile, den Titel oder den Namen, der in der Szene steht</li>
+            <li>Teile es als Video oder schick nur das Audio</li>
+          </ul>
+          <h3 class="minor">Dein Video</h3>
+          <p>Wähle ein Video von deinem Handy und ändere die Stimme, synchronisiere es oder leg Audio drauf. Alles bleibt auf deinem Gerät.</p>
+        </div>
+        <figure class="phone"><video src="../assets/video/meme-de.mp4" poster="../assets/img/de/meme.webp" width="540" height="960" muted loop playsinline autoplay preload="metadata" aria-label="Ein Meme, gemacht mit Voxify: Eilmeldung"></video></figure>
+      </div>
+    </div>
+  </section>
 
   <section class="section" id="share" aria-labelledby="share-title">
     <div class="wrap">
@@ -343,6 +373,7 @@
             <li>Aufnahmen bis 1 Minute</li>
             <li>Im Studio Gespräche mit 2 Sätzen; ein kurzes Video öffnet eins bis 12</li>
             <li>Das Musikstudio: bau und speicher so viele Beats, wie du willst</li>
+            <li>Memes: alle 18 Szenen und Dein Video</li>
           </ul>
           <p class="note">Werbung und die kurzen Videos halten die App kostenlos.</p>
         </div>
@@ -399,12 +430,16 @@
           <p>Tippe auf Video teilen. Voxify macht ein Hochformat-Video mit animierter Wellenform und dem Namen der Stimme als Titel, fertig für TikTok, Reels, Stories und Shorts. Audio senden schickt nur die Audiodatei.</p>
         </details>
         <details>
+          <summary>Kann ich ein Meme mit meiner Stimme machen?</summary>
+          <p>Ja. Tippe auf Memes, wähle eine der 18 Szenen, etwa Eilmeldung oder Torjubel, und nimm jetzt auf oder nutze eine gespeicherte Aufnahme. Schreib die Schlagzeile oder den Namen in die Szene und teile sie als Video oder Audio. Die Szenen sind kostenlos. Unter Dein Video änderst du die Stimme in einem Video von deinem Handy.</p>
+        </details>
+        <details>
           <summary>Wie lang darf eine Aufnahme sein?</summary>
           <p>Bis 1 Minute, mit Voxify Pro bis 3 Minuten. Im Studio kann ein Gespräch bis zu 12 Sätze haben.</p>
         </details>
         <details>
           <summary>Funktioniert es offline?</summary>
-          <p>Ja. Aufnehmen, die Effekte, das Studio und das Musikstudio funktionieren ohne Verbindung.</p>
+          <p>Ja. Aufnehmen, die Effekte, das Studio, die Memes und das Musikstudio funktionieren ohne Verbindung.</p>
         </details>
         <details>
           <summary>Welche Geräte und Sprachen?</summary>
@@ -451,6 +486,6 @@
   </div>
 </footer>
 <script>window.VOXIFY_HINTS = {"en": {"href": "../", "text": "This page is also in English", "lang": "en", "code": "en", "close": "Close"}, "pt-br": {"href": "../pt-br/", "text": "Esta página também está em português", "lang": "pt-BR", "code": "pt-br", "close": "Fechar"}, "es": {"href": "../es/", "text": "Esta página también está en español", "lang": "es", "code": "es", "close": "Cerrar"}, "ja": {"href": "../ja/", "text": "このページは日本語でも読めます", "lang": "ja", "code": "ja", "close": "閉じる"}, "ar": {"href": "../ar/", "text": "هذه الصفحة متوفرة بالعربية أيضًا", "lang": "ar", "code": "ar", "close": "إغلاق"}};</script>
-<script src="../assets/js/site.js?v=20261118" defer></script>
+<script src="../assets/js/site.js?v=20261216" defer></script>
 </body>
 </html>

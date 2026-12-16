@@ -19,7 +19,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/icon-32.png">
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="preload" href="../assets/fonts/rubik-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/site.css?v=20261118">
+<link rel="stylesheet" href="../assets/css/site.css?v=20261216">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Voxify">
 <meta property="og:title" content="Voxify：iPhoneのボイスチェンジャー">
@@ -78,7 +78,7 @@
     "@id": "https://benunes01.github.io/voxify-site/ja/#app"
    },
    "primaryImageOfPage": "https://benunes01.github.io/voxify-site/assets/img/ja/og.jpg",
-   "dateModified": "2026-11-18"
+   "dateModified": "2026-12-16"
   },
   {
    "@type": "MobileApplication",
@@ -94,7 +94,8 @@
     "https://benunes01.github.io/voxify-site/assets/img/ja/studio.webp",
     "https://benunes01.github.io/voxify-site/assets/img/ja/sounds.webp",
     "https://benunes01.github.io/voxify-site/assets/img/ja/music.webp",
-    "https://benunes01.github.io/voxify-site/assets/img/ja/trim.webp"
+    "https://benunes01.github.io/voxify-site/assets/img/ja/trim.webp",
+    "https://benunes01.github.io/voxify-site/assets/img/ja/meme.webp"
    ],
    "operatingSystem": "iOS 15.0 or later",
    "applicationCategory": "MultimediaApplication",
@@ -107,7 +108,7 @@
     "ja",
     "ar"
    ],
-   "softwareVersion": "2.0.4",
+   "softwareVersion": "2.0.7",
    "installUrl": "https://apps.apple.com/app/id6760786758",
    "downloadUrl": "https://apps.apple.com/app/id6760786758",
    "isAccessibleForFree": true,
@@ -137,6 +138,8 @@
     "オチのあとに「バダムツッ」",
     "自分だけのビート",
     "無音をカット、いつでも元に戻せる",
+    "あなたの声でミーム",
+    "あなたの動画",
     "動画でシェア"
    ],
    "publisher": {
@@ -185,6 +188,14 @@
     },
     {
      "@type": "Question",
+     "name": "自分の声でミームを作れますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "はい。「ミーム」をタップして、ニュース速報やゴール実況など18のシーンから選び、その場で録音するか保存した録音を使います。シーンの見出しや名前を書いて、動画か音声でシェアできます。シーンは無料です。「あなたの動画」では、スマホの動画の声を変えられます。"
+     }
+    },
+    {
+     "@type": "Question",
      "name": "録音は何分までできますか？",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -196,7 +207,7 @@
      "name": "オフラインでも使えますか？",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "はい。録音、エフェクト、スタジオ、ミュージックは通信なしで使えます。"
+      "text": "はい。録音、エフェクト、スタジオ、ミーム、ミュージックは通信なしで使えます。"
      }
     },
     {
@@ -312,6 +323,25 @@
       </div>
     </div>
   </section>
+  <section class="section" id="memes" aria-labelledby="memes-title">
+    <div class="wrap">
+      <div class="row row--flip">
+        <div class="row-text">
+          <h2 id="memes-title">あなたの声でミーム</h2>
+          <p>名シーンを選ぶと、あなたの声が音とアニメーションつきで入ります。シーンは18種類、すべて無料です。</p>
+          <ul>
+            <li>ニュース速報、映画の予告編、ゴール実況、空港アナウンスなど</li>
+            <li>その場で録音して声を選ぶか、保存した録音やビートを使えます</li>
+            <li>シーンに出る見出し、タイトル、名前を自由に書けます</li>
+            <li>動画でシェアするか、音声だけを送れます</li>
+          </ul>
+          <h3 class="minor">あなたの動画</h3>
+          <p>スマホの動画を選んで、声を変える・吹き替える・音を入れることができます。すべて端末の中で処理されます。</p>
+        </div>
+        <figure class="phone"><video src="../assets/video/meme-ja.mp4" poster="../assets/img/ja/meme.webp" width="540" height="960" muted loop playsinline autoplay preload="metadata" aria-label="Voxifyで作ったミーム：ニュース速報"></video></figure>
+      </div>
+    </div>
+  </section>
 
   <section class="section" id="share" aria-labelledby="share-title">
     <div class="wrap">
@@ -343,6 +373,7 @@
             <li>録音は最大1分</li>
             <li>スタジオは2セリフまで。短い動画で最大12セリフに</li>
             <li>ミュージック：ビートを好きなだけ作って保存</li>
+            <li>ミーム：18のシーンと「あなたの動画」</li>
           </ul>
           <p class="note">広告と短い動画のおかげで、無料で使えます。</p>
         </div>
@@ -399,12 +430,16 @@
           <p>「動画をシェア」をタップします。波形アニメーションと声の名前のタイトルが入った縦型動画ができ、TikTok、リール、ストーリーズ、ショートにそのまま投稿できます。「音声を送る」なら音声ファイルだけを送れます。</p>
         </details>
         <details>
+          <summary>自分の声でミームを作れますか？</summary>
+          <p>はい。「ミーム」をタップして、ニュース速報やゴール実況など18のシーンから選び、その場で録音するか保存した録音を使います。シーンの見出しや名前を書いて、動画か音声でシェアできます。シーンは無料です。「あなたの動画」では、スマホの動画の声を変えられます。</p>
+        </details>
+        <details>
           <summary>録音は何分までできますか？</summary>
           <p>最大1分、Voxify Proなら3分までです。スタジオの会話は最大12セリフまで作れます。</p>
         </details>
         <details>
           <summary>オフラインでも使えますか？</summary>
-          <p>はい。録音、エフェクト、スタジオ、ミュージックは通信なしで使えます。</p>
+          <p>はい。録音、エフェクト、スタジオ、ミーム、ミュージックは通信なしで使えます。</p>
         </details>
         <details>
           <summary>対応機種と言語は？</summary>
@@ -451,6 +486,6 @@
   </div>
 </footer>
 <script>window.VOXIFY_HINTS = {"en": {"href": "../", "text": "This page is also in English", "lang": "en", "code": "en", "close": "Close"}, "pt-br": {"href": "../pt-br/", "text": "Esta página também está em português", "lang": "pt-BR", "code": "pt-br", "close": "Fechar"}, "es": {"href": "../es/", "text": "Esta página también está en español", "lang": "es", "code": "es", "close": "Cerrar"}, "de": {"href": "../de/", "text": "Diese Seite gibt es auch auf Deutsch", "lang": "de", "code": "de", "close": "Schließen"}, "ar": {"href": "../ar/", "text": "هذه الصفحة متوفرة بالعربية أيضًا", "lang": "ar", "code": "ar", "close": "إغلاق"}};</script>
-<script src="../assets/js/site.js?v=20261118" defer></script>
+<script src="../assets/js/site.js?v=20261216" defer></script>
 </body>
 </html>

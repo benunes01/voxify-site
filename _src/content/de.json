@@ -68,6 +68,19 @@
       }
     ]
   },
+  "memes": {
+    "title": "Memes mit deiner Stimme",
+    "text": "Wähle eine fertige Szene, und deine Stimme kommt hinein, mit Sound und Animation. Es gibt 18 Szenen, alle kostenlos.",
+    "items": [
+      "Eilmeldung, Dramatischer Trailer, Torjubel, Flughafendurchsage und mehr",
+      "Nimm jetzt auf und wähle die Stimme, oder nutze eine gespeicherte Aufnahme oder einen Beat",
+      "Schreib die Schlagzeile, den Titel oder den Namen, der in der Szene steht",
+      "Teile es als Video oder schick nur das Audio"
+    ],
+    "videoTitle": "Dein Video",
+    "videoText": "Wähle ein Video von deinem Handy und ändere die Stimme, synchronisiere es oder leg Audio drauf. Alles bleibt auf deinem Gerät.",
+    "videoLabel": "Ein Meme, gemacht mit Voxify: Eilmeldung"
+  },
   "share": {
     "title": "Als Video teilen",
     "text": "Voxify macht aus deiner Aufnahme ein Hochformat-Video mit animierter Wellenform und dem Namen der Stimme als Titel.",
@@ -87,7 +100,8 @@
       "3 Effekte immer kostenlos, 7 weitere mit einem kurzen Video",
       "Aufnahmen bis 1 Minute",
       "Im Studio Gespräche mit 2 Sätzen; ein kurzes Video öffnet eins bis 12",
-      "Das Musikstudio: bau und speicher so viele Beats, wie du willst"
+      "Das Musikstudio: bau und speicher so viele Beats, wie du willst",
+      "Memes: alle 18 Szenen und Dein Video"
     ],
     "freeNote": "Werbung und die kurzen Videos halten die App kostenlos.",
     "proPrice": "2,99 €, einmalig",
@@ -117,8 +131,9 @@
       {"q": "Schickt Voxify meine Stimme irgendwohin?", "a": "Nein. Jeder Effekt wird auf deinem iPhone verarbeitet, und die Aufnahme bleibt dort, bis du sie selbst teilst. Du brauchst kein Konto."},
       {"q": "Kann ich die Stimme einer WhatsApp-Sprachnachricht ändern?", "a": "Ja. Teile die Sprachnachricht in WhatsApp oder Telegram und wähle Voxify; eine Sprachmemo funktioniert genauso. Ein kurzes Video holt jede Datei herein, oder Voxify Pro importiert bis zu 3 Minuten ohne Videos."},
       {"q": "Wie poste ich es auf TikTok oder Instagram?", "a": "Tippe auf Video teilen. Voxify macht ein Hochformat-Video mit animierter Wellenform und dem Namen der Stimme als Titel, fertig für TikTok, Reels, Stories und Shorts. Audio senden schickt nur die Audiodatei."},
+      {"q": "Kann ich ein Meme mit meiner Stimme machen?", "a": "Ja. Tippe auf Memes, wähle eine der 18 Szenen, etwa Eilmeldung oder Torjubel, und nimm jetzt auf oder nutze eine gespeicherte Aufnahme. Schreib die Schlagzeile oder den Namen in die Szene und teile sie als Video oder Audio. Die Szenen sind kostenlos. Unter Dein Video änderst du die Stimme in einem Video von deinem Handy."},
       {"q": "Wie lang darf eine Aufnahme sein?", "a": "Bis 1 Minute, mit Voxify Pro bis 3 Minuten. Im Studio kann ein Gespräch bis zu 12 Sätze haben."},
-      {"q": "Funktioniert es offline?", "a": "Ja. Aufnehmen, die Effekte, das Studio und das Musikstudio funktionieren ohne Verbindung."},
+      {"q": "Funktioniert es offline?", "a": "Ja. Aufnehmen, die Effekte, das Studio, die Memes und das Musikstudio funktionieren ohne Verbindung."},
       {"q": "Welche Geräte und Sprachen?", "a": "iPhone und iPad ab iOS 15. Die App gibt es auf Deutsch, Englisch, Portugiesisch, Spanisch, Japanisch und Arabisch."},
       {"q": "Ich habe Pro gekauft. Wie bekomme ich es auf ein neues iPhone?", "a": "Nutze denselben Apple Account, öffne Voxify, geh zu Einstellungen und tippe auf Käufe wiederherstellen."}
     ]

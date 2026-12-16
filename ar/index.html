@@ -19,7 +19,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/icon-32.png">
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="preload" href="../assets/fonts/rubik-arabic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/site.css?v=20261118">
+<link rel="stylesheet" href="../assets/css/site.css?v=20261216">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Voxify">
 <meta property="og:title" content="Voxify، مغير الصوت للآيفون">
@@ -78,7 +78,7 @@
     "@id": "https://benunes01.github.io/voxify-site/ar/#app"
    },
    "primaryImageOfPage": "https://benunes01.github.io/voxify-site/assets/img/ar/og.jpg",
-   "dateModified": "2026-11-18"
+   "dateModified": "2026-12-16"
   },
   {
    "@type": "MobileApplication",
@@ -94,7 +94,8 @@
     "https://benunes01.github.io/voxify-site/assets/img/ar/studio.webp",
     "https://benunes01.github.io/voxify-site/assets/img/ar/sounds.webp",
     "https://benunes01.github.io/voxify-site/assets/img/ar/music.webp",
-    "https://benunes01.github.io/voxify-site/assets/img/ar/trim.webp"
+    "https://benunes01.github.io/voxify-site/assets/img/ar/trim.webp",
+    "https://benunes01.github.io/voxify-site/assets/img/ar/meme.webp"
    ],
    "operatingSystem": "iOS 15.0 or later",
    "applicationCategory": "MultimediaApplication",
@@ -107,7 +108,7 @@
     "ja",
     "ar"
    ],
-   "softwareVersion": "2.0.4",
+   "softwareVersion": "2.0.7",
    "installUrl": "https://apps.apple.com/app/id6760786758",
    "downloadUrl": "https://apps.apple.com/app/id6760786758",
    "isAccessibleForFree": true,
@@ -137,6 +138,8 @@
     "طبلة بعد النكتة",
     "اصنع إيقاعك الخاص",
     "احذف الصمت وتراجع متى شئت",
+    "ميمز بصوتك",
+    "فيديوك",
     "شارك كفيديو"
    ],
    "publisher": {
@@ -185,6 +188,14 @@
     },
     {
      "@type": "Question",
+     "name": "هل يمكنني صنع ميم بصوتي؟",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "نعم. اضغط «ميمز»، واختر واحدًا من 18 مشهدًا مثل «خبر عاجل» أو «تعليق الهدف»، ثم سجّل الآن أو استخدم تسجيلًا محفوظًا. اكتب العنوان أو الاسم في المشهد وشاركه كفيديو أو صوت. المشاهد مجانية. وفي «فيديوك» تغيّر صوت فيديو من هاتفك."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "كم يمكن أن يطول التسجيل؟",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -196,7 +207,7 @@
      "name": "هل يعمل بلا إنترنت؟",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "نعم. التسجيل والمؤثرات والاستوديو وصانع الإيقاعات تعمل كلها بلا اتصال."
+      "text": "نعم. التسجيل والمؤثرات والاستوديو والميمز وصانع الإيقاعات تعمل كلها بلا اتصال."
      }
     },
     {
@@ -312,6 +323,25 @@
       </div>
     </div>
   </section>
+  <section class="section" id="memes" aria-labelledby="memes-title">
+    <div class="wrap">
+      <div class="row row--flip">
+        <div class="row-text">
+          <h2 id="memes-title">ميمز بصوتك</h2>
+          <p>اختر مشهدًا جاهزًا ليدخل صوتك فيه مع الأصوات والحركة. هناك 18 مشهدًا، كلها مجانية.</p>
+          <ul>
+            <li>خبر عاجل، وإعلان فيلم درامي، وتعليق الهدف، ونداء المطار، وغيرها</li>
+            <li>سجّل الآن واختر الصوت، أو استخدم تسجيلًا أو إيقاعًا حفظته</li>
+            <li>اكتب العنوان أو الاسم الذي يظهر في المشهد</li>
+            <li>شاركه كفيديو أو أرسل الصوت وحده</li>
+          </ul>
+          <h3 class="minor">فيديوك</h3>
+          <p>اختر فيديو من هاتفك وغيّر صوته أو دبلجه أو أضف إليه صوتًا. كل شيء يبقى على جهازك.</p>
+        </div>
+        <figure class="phone"><video src="../assets/video/meme-ar.mp4" poster="../assets/img/ar/meme.webp" width="540" height="960" muted loop playsinline autoplay preload="metadata" aria-label="ميم صُنع بـ Voxify: خبر عاجل"></video></figure>
+      </div>
+    </div>
+  </section>
 
   <section class="section" id="share" aria-labelledby="share-title">
     <div class="wrap">
@@ -342,6 +372,7 @@
             <li>تسجيلات حتى دقيقة واحدة</li>
             <li>محادثات الاستوديو من جملتين، وفيديو قصير يفتح محادثة حتى 12 جملة</li>
             <li>صانع الإيقاعات: اصنع واحفظ ما تشاء من الإيقاعات</li>
+            <li>الميمز: المشاهد الـ18 و«فيديوك»</li>
           </ul>
           <p class="note">الإعلانات والفيديوهات القصيرة هي ما يبقي التطبيق مجانيًا.</p>
         </div>
@@ -398,12 +429,16 @@
           <p>اضغط «شارك الفيديو». يصنع Voxify فيديو طوليًا بموجة صوتية متحركة واسم الصوت كعنوان، جاهزًا لـ TikTok وReels وStories وShorts. وزر «أرسل الصوت» يرسل الملف الصوتي وحده.</p>
         </details>
         <details>
+          <summary>هل يمكنني صنع ميم بصوتي؟</summary>
+          <p>نعم. اضغط «ميمز»، واختر واحدًا من 18 مشهدًا مثل «خبر عاجل» أو «تعليق الهدف»، ثم سجّل الآن أو استخدم تسجيلًا محفوظًا. اكتب العنوان أو الاسم في المشهد وشاركه كفيديو أو صوت. المشاهد مجانية. وفي «فيديوك» تغيّر صوت فيديو من هاتفك.</p>
+        </details>
+        <details>
           <summary>كم يمكن أن يطول التسجيل؟</summary>
           <p>حتى دقيقة واحدة، أو 3 دقائق مع Voxify Pro. وفي الاستوديو يمكن أن تصل المحادثة إلى 12 جملة.</p>
         </details>
         <details>
           <summary>هل يعمل بلا إنترنت؟</summary>
-          <p>نعم. التسجيل والمؤثرات والاستوديو وصانع الإيقاعات تعمل كلها بلا اتصال.</p>
+          <p>نعم. التسجيل والمؤثرات والاستوديو والميمز وصانع الإيقاعات تعمل كلها بلا اتصال.</p>
         </details>
         <details>
           <summary>ما الأجهزة واللغات المدعومة؟</summary>
@@ -450,6 +485,6 @@
   </div>
 </footer>
 <script>window.VOXIFY_HINTS = {"en": {"href": "../", "text": "This page is also in English", "lang": "en", "code": "en", "close": "Close"}, "pt-br": {"href": "../pt-br/", "text": "Esta página também está em português", "lang": "pt-BR", "code": "pt-br", "close": "Fechar"}, "es": {"href": "../es/", "text": "Esta página también está en español", "lang": "es", "code": "es", "close": "Cerrar"}, "de": {"href": "../de/", "text": "Diese Seite gibt es auch auf Deutsch", "lang": "de", "code": "de", "close": "Schließen"}, "ja": {"href": "../ja/", "text": "このページは日本語でも読めます", "lang": "ja", "code": "ja", "close": "閉じる"}};</script>
-<script src="../assets/js/site.js?v=20261118" defer></script>
+<script src="../assets/js/site.js?v=20261216" defer></script>
 </body>
 </html>

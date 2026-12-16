@@ -8,7 +8,11 @@ Sources (in the app repo, default ../voxify next to this repo):
   and video.mp4, the "share as video" output, for en, pt, es, de, ja;
 - store_screenshots/android_phone/ar/  raw captures for Arabic (the iOS
   store has no Arabic screenshots; the app UI is the same Flutter code);
-- ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png.
+- ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png;
+- the meme clips, only when MEMES_DIR is set: meme-<app language>.mp4,
+  the Breaking news scene exported by the app itself
+  (integration_test/site_memes_video_test.dart in the app repo). Without
+  MEMES_DIR the meme files already in assets/ are kept.
 
 Output goes to assets/img and assets/video. Status bar and home indicator
 are cut off, so iPhone and Android captures look the same on the page.
@@ -16,6 +20,7 @@ Needs Pillow and ffmpeg.
 """
 from __future__ import annotations
 
+import os
 import shutil
 import subprocess
 import sys
@@ -42,6 +47,9 @@ SCREENS = {
     "music": "06_music.png",
     "trim": "05_trim.png",
 }
+# site language -> the app's language code in the meme clip's file name
+MEME_CODES = {"en": "en", "pt-br": "pt", "es": "es", "de": "de", "ja": "ja", "ar": "ar"}
+MEME_POSTER_S = 4.5  # mid-voice: the headline and the live mark are on screen
 WIDTH = 720  # 2x for a phone shown about 360 CSS px wide
 QUALITY = 80
 
@@ -64,7 +72,7 @@ def icon(src: Path, out: Path) -> None:
         im.resize((size, size), Image.LANCZOS).save(out / f"icon-{size}.png", optimize=True)
 
 
-def video(src: Path, mp4: Path, poster: Path) -> None:
+def video(src: Path, mp4: Path, poster: Path, poster_s: float = 6) -> None:
     mp4.parent.mkdir(parents=True, exist_ok=True)
     subprocess.run(
         ["ffmpeg", "-v", "error", "-y", "-i", str(src), "-an",
@@ -74,7 +82,7 @@ def video(src: Path, mp4: Path, poster: Path) -> None:
     )
     tmp = poster.with_suffix(".png")
     subprocess.run(
-        ["ffmpeg", "-v", "error", "-y", "-ss", "6", "-i", str(src), "-frames:v", "1",
+        ["ffmpeg", "-v", "error", "-y", "-ss", str(poster_s), "-i", str(src), "-frames:v", "1",
          "-vf", "scale=540:-2:flags=lanczos", str(tmp)],
         check=True,
     )
@@ -94,6 +102,12 @@ def main() -> None:
         clip = APP / folder / "video.mp4"
         if clip.exists():
             video(clip, SITE / f"assets/video/share-{lang}.mp4", img / lang / "share.webp")
+    memes = os.environ.get("MEMES_DIR")
+    if memes:
+        for lang, code in MEME_CODES.items():
+            video(Path(memes) / f"meme-{code}.mp4", SITE / f"assets/video/meme-{lang}.mp4",
+                  img / lang / "meme.webp", MEME_POSTER_S)
+            print("meme", lang)
     icon(APP / "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png", img)
     for lang, s in sizes.items():
         print(lang, {k: f"{w}x{h}" for k, (w, h) in s.items()})

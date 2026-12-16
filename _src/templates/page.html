@@ -93,6 +93,29 @@
     </div>
   </section>
 
+  {%- if c.memes %}
+  <section class="section" id="memes" aria-labelledby="memes-title">
+    <div class="wrap">
+      <div class="row row--flip{% if not meme_video %} row--solo{% endif %}">
+        <div class="row-text">
+          <h2 id="memes-title">{{ c.memes.title }}</h2>
+          <p>{{ c.memes.text }}</p>
+          <ul>
+            {%- for i in c.memes['items'] %}
+            <li>{{ i }}</li>
+            {%- endfor %}
+          </ul>
+          <h3 class="minor">{{ c.memes.videoTitle }}</h3>
+          <p>{{ c.memes.videoText }}</p>
+        </div>
+        {%- if meme_video %}
+        <figure class="phone"><video src="{{ root }}assets/video/meme-{{ c.lang }}.mp4" poster="{{ root }}assets/img/{{ c.lang }}/meme.webp" width="540" height="960" muted loop playsinline autoplay preload="metadata" aria-label="{{ c.memes.videoLabel }}"></video></figure>
+        {%- endif %}
+      </div>
+    </div>
+  </section>
+  {%- endif %}
+
   <section class="section" id="share" aria-labelledby="share-title">
     <div class="wrap">
       <div class="row{% if not video %} row--solo{% endif %}">

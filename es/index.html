@@ -19,7 +19,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/icon-32.png">
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="preload" href="../assets/fonts/rubik-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/site.css?v=20261118">
+<link rel="stylesheet" href="../assets/css/site.css?v=20261216">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Voxify">
 <meta property="og:title" content="Voxify, el cambiador de voz para iPhone">
@@ -78,7 +78,7 @@
     "@id": "https://benunes01.github.io/voxify-site/es/#app"
    },
    "primaryImageOfPage": "https://benunes01.github.io/voxify-site/assets/img/es/og.jpg",
-   "dateModified": "2026-11-18"
+   "dateModified": "2026-12-16"
   },
   {
    "@type": "MobileApplication",
@@ -94,7 +94,8 @@
     "https://benunes01.github.io/voxify-site/assets/img/es/studio.webp",
     "https://benunes01.github.io/voxify-site/assets/img/es/sounds.webp",
     "https://benunes01.github.io/voxify-site/assets/img/es/music.webp",
-    "https://benunes01.github.io/voxify-site/assets/img/es/trim.webp"
+    "https://benunes01.github.io/voxify-site/assets/img/es/trim.webp",
+    "https://benunes01.github.io/voxify-site/assets/img/es/meme.webp"
    ],
    "operatingSystem": "iOS 15.0 or later",
    "applicationCategory": "MultimediaApplication",
@@ -107,7 +108,7 @@
     "ja",
     "ar"
    ],
-   "softwareVersion": "2.0.4",
+   "softwareVersion": "2.0.7",
    "installUrl": "https://apps.apple.com/app/id6760786758",
    "downloadUrl": "https://apps.apple.com/app/id6760786758",
    "isAccessibleForFree": true,
@@ -137,6 +138,8 @@
     "Ba dum tss tras el chiste",
     "Crea tu ritmo",
     "Recorta el silencio, deshaz lo que quieras",
+    "Memes con tu voz",
+    "Tu video",
     "Compártelo como video"
    ],
    "publisher": {
@@ -185,6 +188,14 @@
     },
     {
      "@type": "Question",
+     "name": "¿Puedo hacer un meme con mi voz?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. Toca Memes, elige una de las 18 escenas, como Última hora o Narración de gol, y graba ahora o usa una grabación guardada. Escribe el titular o el nombre de la escena y compártelo como video o audio. Las escenas son gratis. En Tu video, le cambias la voz a un video de tu teléfono."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "¿Cuánto puede durar una grabación?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -196,7 +207,7 @@
      "name": "¿Funciona sin conexión?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Sí. Grabar, los efectos, el Estudio y el estudio de música funcionan sin conexión."
+      "text": "Sí. Grabar, los efectos, el Estudio, los memes y el estudio de música funcionan sin conexión."
      }
     },
     {
@@ -312,6 +323,25 @@
       </div>
     </div>
   </section>
+  <section class="section" id="memes" aria-labelledby="memes-title">
+    <div class="wrap">
+      <div class="row row--flip">
+        <div class="row-text">
+          <h2 id="memes-title">Memes con tu voz</h2>
+          <p>Elige una escena lista y tu voz entra en ella, con sonido y animación. Son 18 escenas, todas gratis.</p>
+          <ul>
+            <li>Última hora, Tráiler dramático, Narración de gol, Aviso de aeropuerto y más</li>
+            <li>Graba ahora y elige la voz, o usa una grabación o un ritmo que guardaste</li>
+            <li>Escribe el titular, el título o el nombre que sale en la escena</li>
+            <li>Compártelo como video o envía solo el audio</li>
+          </ul>
+          <h3 class="minor">Tu video</h3>
+          <p>Elige un video de tu teléfono y cámbiale la voz, dóblalo o ponle audio. Todo se queda en tu dispositivo.</p>
+        </div>
+        <figure class="phone"><video src="../assets/video/meme-es.mp4" poster="../assets/img/es/meme.webp" width="540" height="960" muted loop playsinline autoplay preload="metadata" aria-label="Un meme hecho con Voxify: Última hora"></video></figure>
+      </div>
+    </div>
+  </section>
 
   <section class="section" id="share" aria-labelledby="share-title">
     <div class="wrap">
@@ -343,6 +373,7 @@
             <li>Grabaciones de hasta 1 minuto</li>
             <li>En el Estudio, conversaciones de 2 frases; un video corto abre una hasta 12</li>
             <li>El estudio de música: crea y guarda todos los ritmos que quieras</li>
+            <li>Memes: las 18 escenas y Tu video</li>
           </ul>
           <p class="note">Los anuncios y los videos cortos son lo que lo mantiene gratis.</p>
         </div>
@@ -399,12 +430,16 @@
           <p>Toca Compartir video. Voxify crea un video vertical con una onda animada y el nombre de la voz como título, listo para TikTok, Reels, Stories y Shorts. Enviar audio manda solo el archivo de audio.</p>
         </details>
         <details>
+          <summary>¿Puedo hacer un meme con mi voz?</summary>
+          <p>Sí. Toca Memes, elige una de las 18 escenas, como Última hora o Narración de gol, y graba ahora o usa una grabación guardada. Escribe el titular o el nombre de la escena y compártelo como video o audio. Las escenas son gratis. En Tu video, le cambias la voz a un video de tu teléfono.</p>
+        </details>
+        <details>
           <summary>¿Cuánto puede durar una grabación?</summary>
           <p>Hasta 1 minuto, o 3 minutos con Voxify Pro. En el Estudio, una conversación puede tener hasta 12 frases.</p>
         </details>
         <details>
           <summary>¿Funciona sin conexión?</summary>
-          <p>Sí. Grabar, los efectos, el Estudio y el estudio de música funcionan sin conexión.</p>
+          <p>Sí. Grabar, los efectos, el Estudio, los memes y el estudio de música funcionan sin conexión.</p>
         </details>
         <details>
           <summary>¿En qué dispositivos e idiomas?</summary>
@@ -451,6 +486,6 @@
   </div>
 </footer>
 <script>window.VOXIFY_HINTS = {"en": {"href": "../", "text": "This page is also in English", "lang": "en", "code": "en", "close": "Close"}, "pt-br": {"href": "../pt-br/", "text": "Esta página também está em português", "lang": "pt-BR", "code": "pt-br", "close": "Fechar"}, "de": {"href": "../de/", "text": "Diese Seite gibt es auch auf Deutsch", "lang": "de", "code": "de", "close": "Schließen"}, "ja": {"href": "../ja/", "text": "このページは日本語でも読めます", "lang": "ja", "code": "ja", "close": "閉じる"}, "ar": {"href": "../ar/", "text": "هذه الصفحة متوفرة بالعربية أيضًا", "lang": "ar", "code": "ar", "close": "إغلاق"}};</script>
-<script src="../assets/js/site.js?v=20261118" defer></script>
+<script src="../assets/js/site.js?v=20261216" defer></script>
 </body>
 </html>

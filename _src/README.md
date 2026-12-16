@@ -11,7 +11,9 @@ Someone lands here from a search, an AI answer or a shared link and decides in
 seconds. The page shows the real app (captures from the app repo, never
 mockups), says in one sentence what it does, and sends them to the App Store.
 Every fact is the App Store listing's own (`docs/store/listing_2.0.4.json` in
-the app repo), so the page, the store and what AI assistants repeat agree.
+the app repo), so the page, the store and what AI assistants repeat agree. The one exception is Memes
+(in the app since 2.0.5, not yet in the store description): its facts come
+from the app's code (`lib/features/memes`) and its own strings.
 
 Before designing, 9 comparable sites were looked at (Voicemod Mobile,
 MagicCall, Funcalls, Fuvoch, VoiceWave; Halide, Overcast, Things, Just Press
@@ -28,6 +30,7 @@ invented proof.
 | Hero | Name, what it is, the store's first line, official App Store badge, the home screen with the effect grid. |
 | 14 voice effects | The effect names are what people search for ("robot voice", "chipmunk"). Which are Pro, said plainly. |
 | Studio (4 rows) | What no other voice changer has: conversations in different voices, a sound after a line, beats, trim/undo. |
+| Memes | The newest thing to make and post: the voice in 18 ready scenes, all free, plus "Your video". A muted loop of the Breaking news scene, exported by the app. |
 | Share as a video | The output people post. Muted loop of a real exported video; plus the WhatsApp import, a top search. |
 | Free, or Pro once | Price in plain words, local price, no subscription. |
 | Privacy | No account, on-device, and an honest line about analytics and ads. |
@@ -65,6 +68,7 @@ Analytics shows installs per page (`website-en`, `website-pt-br`, ...).
 
 ```
 python3 _src/build_assets.py ../voxify   # screenshots, icons, video (Pillow, ffmpeg)
+MEMES_DIR=/path/to/clips python3 _src/build_assets.py ../voxify   # also the meme clips
 python3 _src/og.py                       # link preview images (Playwright)
 python3 _src/build.py                    # pages, sitemap.xml, llms.txt (jinja2)
 python3 _src/check.py /tmp/shots         # opens every page at 1440 and 390 px
@@ -73,6 +77,12 @@ python3 _src/check.py /tmp/shots         # opens every page at 1440 and 390 px
 Text: `_src/content/<lang>.json`. Legal text: `_src/legal/*.html`.
 Version, prices and minimum iOS are in `_src/build.py` (APP) and in the
 content files; update them with each release.
+
+The meme clips are made in the app repo with
+`flutter test integration_test/site_memes_video_test.dart -d <iPhone simulator>
+--dart-define=SITE_MEMES_DIR=/path/to/clips`: the app's own mixer, painter and
+encoder export the Breaking news scene with its default headline in each
+language. Nothing plays while it runs.
 
 Screens come from the app repo: `store_screenshots/iphone_6.9_v2/<locale>/`
 (iPhone) and `store_screenshots/android_phone/ar/` (Arabic: the iOS store has

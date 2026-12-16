@@ -1,4 +1,4 @@
-// Voxify site: language hint, language menu, share video. Nothing here is needed to read the page.
+// Voxify site: language hint, language menu, the memes and share videos. Nothing here is needed to read the page.
 (function () {
   "use strict";
 
@@ -58,10 +58,9 @@
     });
   }
 
-  // The share video plays only while visible, and not at all for reduced motion.
-  var video = document.querySelector("#share video");
-  if (video) {
-    var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // The videos (memes, share) play only while visible, and not at all for reduced motion.
+  var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  Array.prototype.forEach.call(document.querySelectorAll("#memes video, #share video"), function (video) {
     if (still) {
       video.removeAttribute("autoplay");
       video.pause();
@@ -74,5 +73,5 @@
         });
       }, { threshold: 0.25 }).observe(video);
     }
-  }
+  });
 })();

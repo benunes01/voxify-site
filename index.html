@@ -19,7 +19,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="assets/img/icon-32.png">
 <link rel="apple-touch-icon" href="assets/img/icon-180.png">
 <link rel="preload" href="assets/fonts/rubik-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css?v=20261118">
+<link rel="stylesheet" href="assets/css/site.css?v=20261216">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Voxify">
 <meta property="og:title" content="Voxify, a voice changer for iPhone">
@@ -78,7 +78,7 @@
     "@id": "https://benunes01.github.io/voxify-site/#app"
    },
    "primaryImageOfPage": "https://benunes01.github.io/voxify-site/assets/img/en/og.jpg",
-   "dateModified": "2026-11-18"
+   "dateModified": "2026-12-16"
   },
   {
    "@type": "MobileApplication",
@@ -94,7 +94,8 @@
     "https://benunes01.github.io/voxify-site/assets/img/en/studio.webp",
     "https://benunes01.github.io/voxify-site/assets/img/en/sounds.webp",
     "https://benunes01.github.io/voxify-site/assets/img/en/music.webp",
-    "https://benunes01.github.io/voxify-site/assets/img/en/trim.webp"
+    "https://benunes01.github.io/voxify-site/assets/img/en/trim.webp",
+    "https://benunes01.github.io/voxify-site/assets/img/en/meme.webp"
    ],
    "operatingSystem": "iOS 15.0 or later",
    "applicationCategory": "MultimediaApplication",
@@ -107,7 +108,7 @@
     "ja",
     "ar"
    ],
-   "softwareVersion": "2.0.4",
+   "softwareVersion": "2.0.7",
    "installUrl": "https://apps.apple.com/app/id6760786758",
    "downloadUrl": "https://apps.apple.com/app/id6760786758",
    "isAccessibleForFree": true,
@@ -137,6 +138,8 @@
     "A rimshot after the joke",
     "Make your own beat",
     "Cut the silence, undo anything",
+    "Memes with your voice",
+    "Your video",
     "Share it as a video"
    ],
    "publisher": {
@@ -185,6 +188,14 @@
     },
     {
      "@type": "Question",
+     "name": "Can I make a meme with my voice?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Tap Memes, pick one of the 18 scenes, such as Breaking news or Goal commentary, and record now or use a saved recording. Write the headline or name on the scene and share it as a video or audio. The scenes are free. In Your video, you change the voice of a video from your phone."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "How long can a recording be?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -196,7 +207,7 @@
      "name": "Does it work offline?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. Recording, the effects, the Studio and the music maker all work without a connection."
+      "text": "Yes. Recording, the effects, the Studio, the memes and the music maker all work without a connection."
      }
     },
     {
@@ -312,6 +323,25 @@
       </div>
     </div>
   </section>
+  <section class="section" id="memes" aria-labelledby="memes-title">
+    <div class="wrap">
+      <div class="row row--flip">
+        <div class="row-text">
+          <h2 id="memes-title">Memes with your voice</h2>
+          <p>Pick a ready scene and your voice goes into it, with sound and animation. There are 18 scenes, all free.</p>
+          <ul>
+            <li>Breaking news, Dramatic trailer, Goal commentary, Airport announcement and more</li>
+            <li>Record now and pick the voice, or use a recording or a beat you saved</li>
+            <li>Write the headline, title or name that shows on the scene</li>
+            <li>Share it as a video or send just the audio</li>
+          </ul>
+          <h3 class="minor">Your video</h3>
+          <p>Choose a video from your phone and change the voice, dub it or add audio. It all stays on your device.</p>
+        </div>
+        <figure class="phone"><video src="assets/video/meme-en.mp4" poster="assets/img/en/meme.webp" width="540" height="960" muted loop playsinline autoplay preload="metadata" aria-label="A meme made with Voxify: Breaking news"></video></figure>
+      </div>
+    </div>
+  </section>
 
   <section class="section" id="share" aria-labelledby="share-title">
     <div class="wrap">
@@ -343,6 +373,7 @@
             <li>Recordings up to 1 minute</li>
             <li>Studio conversations of 2 lines; a short video opens one up to 12</li>
             <li>The music maker: make and save as many beats as you like</li>
+            <li>Memes: all 18 scenes and Your video</li>
           </ul>
           <p class="note">Ads and the short videos are what keep it free.</p>
         </div>
@@ -399,12 +430,16 @@
           <p>Tap Share video. Voxify makes a vertical video with an animated waveform and the voice name as the title, ready for TikTok, Reels, Stories and Shorts. Send audio sends just the audio file.</p>
         </details>
         <details>
+          <summary>Can I make a meme with my voice?</summary>
+          <p>Yes. Tap Memes, pick one of the 18 scenes, such as Breaking news or Goal commentary, and record now or use a saved recording. Write the headline or name on the scene and share it as a video or audio. The scenes are free. In Your video, you change the voice of a video from your phone.</p>
+        </details>
+        <details>
           <summary>How long can a recording be?</summary>
           <p>Up to 1 minute, or 3 minutes with Voxify Pro. In the Studio, a conversation can have up to 12 lines.</p>
         </details>
         <details>
           <summary>Does it work offline?</summary>
-          <p>Yes. Recording, the effects, the Studio and the music maker all work without a connection.</p>
+          <p>Yes. Recording, the effects, the Studio, the memes and the music maker all work without a connection.</p>
         </details>
         <details>
           <summary>Which devices and languages?</summary>
@@ -451,6 +486,6 @@
   </div>
 </footer>
 <script>window.VOXIFY_HINTS = {"pt-br": {"href": "pt-br/", "text": "Esta página também está em português", "lang": "pt-BR", "code": "pt-br", "close": "Fechar"}, "es": {"href": "es/", "text": "Esta página también está en español", "lang": "es", "code": "es", "close": "Cerrar"}, "de": {"href": "de/", "text": "Diese Seite gibt es auch auf Deutsch", "lang": "de", "code": "de", "close": "Schließen"}, "ja": {"href": "ja/", "text": "このページは日本語でも読めます", "lang": "ja", "code": "ja", "close": "閉じる"}, "ar": {"href": "ar/", "text": "هذه الصفحة متوفرة بالعربية أيضًا", "lang": "ar", "code": "ar", "close": "إغلاق"}};</script>
-<script src="assets/js/site.js?v=20261118" defer></script>
+<script src="assets/js/site.js?v=20261216" defer></script>
 </body>
 </html>

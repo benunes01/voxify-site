@@ -68,6 +68,19 @@
       }
     ]
   },
+  "memes": {
+    "title": "Memes con tu voz",
+    "text": "Elige una escena lista y tu voz entra en ella, con sonido y animación. Son 18 escenas, todas gratis.",
+    "items": [
+      "Última hora, Tráiler dramático, Narración de gol, Aviso de aeropuerto y más",
+      "Graba ahora y elige la voz, o usa una grabación o un ritmo que guardaste",
+      "Escribe el titular, el título o el nombre que sale en la escena",
+      "Compártelo como video o envía solo el audio"
+    ],
+    "videoTitle": "Tu video",
+    "videoText": "Elige un video de tu teléfono y cámbiale la voz, dóblalo o ponle audio. Todo se queda en tu dispositivo.",
+    "videoLabel": "Un meme hecho con Voxify: Última hora"
+  },
   "share": {
     "title": "Compártelo como video",
     "text": "Voxify convierte tu grabación en un video vertical, con una onda animada y el nombre de la voz como título.",
@@ -87,7 +100,8 @@
       "3 efectos siempre gratis y 7 más con un video corto",
       "Grabaciones de hasta 1 minuto",
       "En el Estudio, conversaciones de 2 frases; un video corto abre una hasta 12",
-      "El estudio de música: crea y guarda todos los ritmos que quieras"
+      "El estudio de música: crea y guarda todos los ritmos que quieras",
+      "Memes: las 18 escenas y Tu video"
     ],
     "freeNote": "Los anuncios y los videos cortos son lo que lo mantiene gratis.",
     "proPrice": "un solo pago",
@@ -117,8 +131,9 @@
       {"q": "¿Voxify envía mi voz a algún sitio?", "a": "No. Todos los efectos se procesan en tu iPhone, y la grabación se queda ahí hasta que tú la compartes. No necesitas cuenta."},
       {"q": "¿Puedo cambiar la voz de un audio de WhatsApp?", "a": "Sí. En WhatsApp o Telegram, comparte el audio y elige Voxify; una grabación de Notas de Voz funciona igual. Un video corto trae cada archivo, o Voxify Pro importa hasta 3 minutos sin videos."},
       {"q": "¿Cómo lo publico en TikTok o Instagram?", "a": "Toca Compartir video. Voxify crea un video vertical con una onda animada y el nombre de la voz como título, listo para TikTok, Reels, Stories y Shorts. Enviar audio manda solo el archivo de audio."},
+      {"q": "¿Puedo hacer un meme con mi voz?", "a": "Sí. Toca Memes, elige una de las 18 escenas, como Última hora o Narración de gol, y graba ahora o usa una grabación guardada. Escribe el titular o el nombre de la escena y compártelo como video o audio. Las escenas son gratis. En Tu video, le cambias la voz a un video de tu teléfono."},
       {"q": "¿Cuánto puede durar una grabación?", "a": "Hasta 1 minuto, o 3 minutos con Voxify Pro. En el Estudio, una conversación puede tener hasta 12 frases."},
-      {"q": "¿Funciona sin conexión?", "a": "Sí. Grabar, los efectos, el Estudio y el estudio de música funcionan sin conexión."},
+      {"q": "¿Funciona sin conexión?", "a": "Sí. Grabar, los efectos, el Estudio, los memes y el estudio de música funcionan sin conexión."},
       {"q": "¿En qué dispositivos e idiomas?", "a": "iPhone y iPad con iOS 15 o posterior. La app está en español, inglés, portugués, alemán, japonés y árabe."},
       {"q": "Compré Pro. ¿Cómo lo tengo en un iPhone nuevo?", "a": "Usa la misma Cuenta de Apple, abre Voxify, ve a Ajustes y toca Restaurar Compras."}
     ]

@@ -114,6 +114,19 @@
       }
     ]
   },
+  "memes": {
+    "title": "Memes with your voice",
+    "text": "Pick a ready scene and your voice goes into it, with sound and animation. There are 18 scenes, all free.",
+    "items": [
+      "Breaking news, Dramatic trailer, Goal commentary, Airport announcement and more",
+      "Record now and pick the voice, or use a recording or a beat you saved",
+      "Write the headline, title or name that shows on the scene",
+      "Share it as a video or send just the audio"
+    ],
+    "videoTitle": "Your video",
+    "videoText": "Choose a video from your phone and change the voice, dub it or add audio. It all stays on your device.",
+    "videoLabel": "A meme made with Voxify: Breaking news"
+  },
   "share": {
     "title": "Share it as a video",
     "text": "Voxify turns your recording into a vertical video with an animated waveform and the voice name as the title.",
@@ -133,7 +146,8 @@
       "3 effects always free, 7 more with a short video",
       "Recordings up to 1 minute",
       "Studio conversations of 2 lines; a short video opens one up to 12",
-      "The music maker: make and save as many beats as you like"
+      "The music maker: make and save as many beats as you like",
+      "Memes: all 18 scenes and Your video"
     ],
     "freeNote": "Ads and the short videos are what keep it free.",
     "proPrice": "US$2.99 once",
@@ -185,12 +199,16 @@
         "a": "Tap Share video. Voxify makes a vertical video with an animated waveform and the voice name as the title, ready for TikTok, Reels, Stories and Shorts. Send audio sends just the audio file."
       },
       {
+        "q": "Can I make a meme with my voice?",
+        "a": "Yes. Tap Memes, pick one of the 18 scenes, such as Breaking news or Goal commentary, and record now or use a saved recording. Write the headline or name on the scene and share it as a video or audio. The scenes are free. In Your video, you change the voice of a video from your phone."
+      },
+      {
         "q": "How long can a recording be?",
         "a": "Up to 1 minute, or 3 minutes with Voxify Pro. In the Studio, a conversation can have up to 12 lines."
       },
       {
         "q": "Does it work offline?",
-        "a": "Yes. Recording, the effects, the Studio and the music maker all work without a connection."
+        "a": "Yes. Recording, the effects, the Studio, the memes and the music maker all work without a connection."
       },
       {
         "q": "Which devices and languages?",
