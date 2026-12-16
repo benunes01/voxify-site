@@ -53,13 +53,18 @@ def main() -> None:
         shots.mkdir(parents=True, exist_ok=True)
     root = Path(tempfile.mkdtemp())
     (root / "voxify-site").symlink_to(SITE)
+    # Chrome opens many connections at once; the default queue of 5 resets some of them.
+    http.server.ThreadingHTTPServer.request_queue_size = 128
     server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(NoStore, directory=str(root)))
     threading.Thread(target=server.serve_forever, daemon=True).start()
     base = f"http://127.0.0.1:{server.server_address[1]}/voxify-site/"
     problems: list[str] = []
 
     with sync_playwright() as pw:
-        browser = pw.chromium.launch()
+        try:
+            browser = pw.chromium.launch()
+        except Exception:  # Playwright's own Chromium missing: the installed Chrome
+            browser = pw.chromium.launch(channel="chrome")
         for size, (w, h) in SIZES.items():
             ctx = browser.new_context(viewport={"width": w, "height": h}, device_scale_factor=1,
                                       locale="en-US", reduced_motion="no-preference")
