@@ -1,77 +1,81 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://benunes01.github.io/voxify-site/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://benunes01.github.io/voxify-site/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://benunes01.github.io/voxify-site/pt-br/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://benunes01.github.io/voxify-site/es/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://benunes01.github.io/voxify-site/de/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://benunes01.github.io/voxify-site/ja/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://benunes01.github.io/voxify-site/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://benunes01.github.io/voxify-site/"/>
+    <loc>https://usevoxify.com/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://usevoxify.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://usevoxify.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://usevoxify.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://usevoxify.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://usevoxify.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://usevoxify.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://usevoxify.com/"/>
   </url>
   <url>
-    <loc>https://benunes01.github.io/voxify-site/pt-br/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://benunes01.github.io/voxify-site/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://benunes01.github.io/voxify-site/pt-br/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://benunes01.github.io/voxify-site/es/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://benunes01.github.io/voxify-site/de/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://benunes01.github.io/voxify-site/ja/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://benunes01.github.io/voxify-site/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://benunes01.github.io/voxify-site/"/>
+    <loc>https://usevoxify.com/pt-br/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://usevoxify.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://usevoxify.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://usevoxify.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://usevoxify.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://usevoxify.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://usevoxify.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://usevoxify.com/"/>
   </url>
   <url>
-    <loc>https://benunes01.github.io/voxify-site/es/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://benunes01.github.io/voxify-site/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://benunes01.github.io/voxify-site/pt-br/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://benunes01.github.io/voxify-site/es/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://benunes01.github.io/voxify-site/de/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://benunes01.github.io/voxify-site/ja/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://benunes01.github.io/voxify-site/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://benunes01.github.io/voxify-site/"/>
+    <loc>https://usevoxify.com/es/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://usevoxify.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://usevoxify.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://usevoxify.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://usevoxify.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://usevoxify.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://usevoxify.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://usevoxify.com/"/>
   </url>
   <url>
-    <loc>https://benunes01.github.io/voxify-site/de/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://benunes01.github.io/voxify-site/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://benunes01.github.io/voxify-site/pt-br/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://benunes01.github.io/voxify-site/es/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://benunes01.github.io/voxify-site/de/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://benunes01.github.io/voxify-site/ja/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://benunes01.github.io/voxify-site/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://benunes01.github.io/voxify-site/"/>
+    <loc>https://usevoxify.com/de/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://usevoxify.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://usevoxify.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://usevoxify.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://usevoxify.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://usevoxify.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://usevoxify.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://usevoxify.com/"/>
   </url>
   <url>
-    <loc>https://benunes01.github.io/voxify-site/ja/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://benunes01.github.io/voxify-site/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://benunes01.github.io/voxify-site/pt-br/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://benunes01.github.io/voxify-site/es/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://benunes01.github.io/voxify-site/de/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://benunes01.github.io/voxify-site/ja/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://benunes01.github.io/voxify-site/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://benunes01.github.io/voxify-site/"/>
+    <loc>https://usevoxify.com/ja/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://usevoxify.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://usevoxify.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://usevoxify.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://usevoxify.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://usevoxify.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://usevoxify.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://usevoxify.com/"/>
   </url>
   <url>
-    <loc>https://benunes01.github.io/voxify-site/ar/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://benunes01.github.io/voxify-site/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://benunes01.github.io/voxify-site/pt-br/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://benunes01.github.io/voxify-site/es/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://benunes01.github.io/voxify-site/de/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://benunes01.github.io/voxify-site/ja/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://benunes01.github.io/voxify-site/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://benunes01.github.io/voxify-site/"/>
+    <loc>https://usevoxify.com/ar/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://usevoxify.com/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://usevoxify.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://usevoxify.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://usevoxify.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://usevoxify.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://usevoxify.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://usevoxify.com/"/>
   </url>
   <url>
-    <loc>https://benunes01.github.io/voxify-site/privacy.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <loc>https://usevoxify.com/privacy.html</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://benunes01.github.io/voxify-site/terms.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <loc>https://usevoxify.com/terms.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://usevoxify.com/refunds.html</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
 </urlset>

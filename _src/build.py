@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Builds the Voxify site: one page per language, the legal pages, 404,
-sitemap.xml and llms.txt.
+sitemap.xml, robots.txt and llms.txt.
 
     python3 _src/build.py
 
@@ -22,9 +22,10 @@ from PIL import Image
 SRC = Path(__file__).resolve().parent
 SITE = SRC.parent
 
-BASE = "https://benunes01.github.io/voxify-site/"
-BASE_PATH = "/voxify-site/"
+BASE = "https://usevoxify.com/"
+BASE_PATH = "/"
 LANGS = ["en", "pt-br", "es", "de", "ja", "ar"]
+LEGAL = ("privacy", "terms", "refunds")
 APP = {
     "id": "6760786758",
     "pt": "128666146",  # App Store Connect provider token for campaign links
@@ -181,7 +182,7 @@ def main() -> None:
     # legal pages and 404 (English)
     legal = env.get_template("legal.html")
     en = content["en"]
-    for name in ("privacy", "terms"):
+    for name in LEGAL:
         body = (SRC / "legal" / f"{name}.html").read_text()
         title = re.search(r"<h1>(.*?)</h1>", body).group(1)
         (SITE / f"{name}.html").write_text(legal.render(
@@ -205,13 +206,16 @@ def main() -> None:
         f"\n  <url>\n    <loc>{BASE + content[l]['path']}</loc>\n    <lastmod>{TODAY}</lastmod>{alt}\n  </url>"
         for l in LANGS
     ) + "".join(f"\n  <url>\n    <loc>{BASE}{n}.html</loc>\n    <lastmod>{TODAY}</lastmod>\n  </url>"
-                for n in ("privacy", "terms"))
+                for n in LEGAL)
     (SITE / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">'
         f"{urls}\n</urlset>\n"
     )
     print("sitemap.xml")
+
+    (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {BASE}sitemap.xml\n")
+    print("robots.txt")
 
     # llms.txt: the facts in plain text for AI assistants
     fx = en["effects"]["items"]
@@ -259,6 +263,7 @@ def main() -> None:
         "",
         f"- [Privacy Policy]({BASE}privacy.html)",
         f"- [Terms of Use]({BASE}terms.html)",
+        f"- [Refund Policy]({BASE}refunds.html)",
         f"- Contact: {APP['email']}",
         "",
     ]

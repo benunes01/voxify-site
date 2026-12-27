@@ -22,15 +22,16 @@
 
 ## Pages
 
-- [English](https://benunes01.github.io/voxify-site/): Record your voice, pick one of 14 effects like Robot, Chipmunk, Demon or Female Voice, and share it as a video. Free for iPhone and iPad, no account.
-- [Português](https://benunes01.github.io/voxify-site/pt-br/): Grave sua voz, escolha um de 14 efeitos como Robô, Chipmunk, Demônio ou Voz Feminina e compartilhe como vídeo. Grátis para iPhone e iPad, sem cadastro.
-- [Español](https://benunes01.github.io/voxify-site/es/): Graba tu voz, elige uno de 14 efectos como Robot, Chipmunk, Demonio o Voz Femenina y compártelo como video. Gratis para iPhone y iPad, sin registro.
-- [Deutsch](https://benunes01.github.io/voxify-site/de/): Nimm deine Stimme auf, wähle einen von 14 Effekten wie Roboter, Chipmunk, Dämon oder Frauenstimme und teile sie als Video. Kostenlos für iPhone und iPad, ohne Konto.
-- [日本語](https://benunes01.github.io/voxify-site/ja/): 録音して、ロボット、チップマンク、デーモン、女声など14種類のエフェクトから選ぶだけ。動画でシェアもできます。iPhone・iPad対応、無料、アカウント登録なし。
-- [العربية](https://benunes01.github.io/voxify-site/ar/): سجّل صوتك، واختر واحدًا من 14 مؤثرًا مثل روبوت وسنجاب وشيطان وصوت نسائي، وشاركه كفيديو. مجاني للآيفون والآيباد، بلا حساب.
+- [English](https://usevoxify.com/): Record your voice, pick one of 14 effects like Robot, Chipmunk, Demon or Female Voice, and share it as a video. Free for iPhone and iPad, no account.
+- [Português](https://usevoxify.com/pt-br/): Grave sua voz, escolha um de 14 efeitos como Robô, Chipmunk, Demônio ou Voz Feminina e compartilhe como vídeo. Grátis para iPhone e iPad, sem cadastro.
+- [Español](https://usevoxify.com/es/): Graba tu voz, elige uno de 14 efectos como Robot, Chipmunk, Demonio o Voz Femenina y compártelo como video. Gratis para iPhone y iPad, sin registro.
+- [Deutsch](https://usevoxify.com/de/): Nimm deine Stimme auf, wähle einen von 14 Effekten wie Roboter, Chipmunk, Dämon oder Frauenstimme und teile sie als Video. Kostenlos für iPhone und iPad, ohne Konto.
+- [日本語](https://usevoxify.com/ja/): 録音して、ロボット、チップマンク、デーモン、女声など14種類のエフェクトから選ぶだけ。動画でシェアもできます。iPhone・iPad対応、無料、アカウント登録なし。
+- [العربية](https://usevoxify.com/ar/): سجّل صوتك، واختر واحدًا من 14 مؤثرًا مثل روبوت وسنجاب وشيطان وصوت نسائي، وشاركه كفيديو. مجاني للآيفون والآيباد، بلا حساب.
 
 ## Policies
 
-- [Privacy Policy](https://benunes01.github.io/voxify-site/privacy.html)
-- [Terms of Use](https://benunes01.github.io/voxify-site/terms.html)
+- [Privacy Policy](https://usevoxify.com/privacy.html)
+- [Terms of Use](https://usevoxify.com/terms.html)
+- [Refund Policy](https://usevoxify.com/refunds.html)
 - Contact: becaptainstudio@gmail.com

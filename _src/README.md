@@ -1,8 +1,7 @@
 # Voxify site
 
-The public page of Voxify at https://benunes01.github.io/voxify-site/, one
-page per app language, plus the privacy policy and terms the app and both
-stores link to. Static HTML built by a small Python script; GitHub Pages
+The public page of Voxify at https://usevoxify.com/, one page per app
+language, plus the privacy policy, the terms and the refund policy. Static HTML built by a small Python script; GitHub Pages
 serves the repo root (Jekyll skips this `_src` folder).
 
 ## The idea
@@ -44,8 +43,7 @@ invented proof.
   image per language (`assets/img/<lang>/og.jpg`).
 - `sitemap.xml` with the alternates, `llms.txt` with the facts in plain text.
 - Smart App Banner (`apple-itunes-app`) with the campaign token.
-- No robots.txt here: crawlers only read it at the domain root
-  (benunes01.github.io), where there is none, so everything is allowed.
+- `robots.txt` allows everything and names the sitemap.
 - No third-party requests: fonts (Rubik, OFL) and the App Store badges
   (Apple Marketing Tools) are self-hosted. Germany has fined sites for
   loading Google Fonts from Google.
@@ -63,6 +61,17 @@ Analytics shows installs per page (`website-en`, `website-pt-br`, ...).
 - Audio samples of the effects: the strongest proof would be 10 seconds of a
   real voice through 3 effects, but that needs a real recording.
 - Legal pages in other languages: English only, one URL for all stores.
+
+## The address
+
+- GitHub Pages serves it, with `usevoxify.com` as the custom domain (the `CNAME` file). The DNS is
+  at Cloudflare, "DNS only": 4 `A` and 4 `AAAA` records of GitHub's, and `www` to
+  `benunes01.github.io`.
+- The app and the stores open `benunes01.github.io/voxify-site/privacy.html` and `terms.html`:
+  GitHub sends those to the new address by itself while the custom domain is set. Keep it set.
+- DNS first, `CNAME` after: the other way round, the old address leads nowhere.
+- When the full website (voxify-api) takes the domain over, it must answer `/privacy.html`,
+  `/terms.html` and `/refunds.html` too.
 
 ## Rebuild
 

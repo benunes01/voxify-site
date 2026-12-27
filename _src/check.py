@@ -3,8 +3,8 @@
 
     python3 _src/check.py [screenshot dir]
 
-Serves the site at http://127.0.0.1:<port>/voxify-site/ (same path as
-GitHub Pages) with caching off, then for each page at 1440 and 390 px:
+Serves the site at http://127.0.0.1:<port>/ (the root, as on
+usevoxify.com) with caching off, then for each page at 1440 and 390 px:
 console errors, failed requests, broken images, anything wider than the
 screen, forbidden text (null, undefined, NaN, em dash), JSON-LD that does
 not parse, and one h1. Saves full-page screenshots when a dir is given.
@@ -15,14 +15,13 @@ import functools
 import http.server
 import json
 import sys
-import tempfile
 import threading
 from pathlib import Path
 
 from playwright.sync_api import sync_playwright
 
 SITE = Path(__file__).resolve().parent.parent
-PAGES = ["", "pt-br/", "es/", "de/", "ja/", "ar/", "privacy.html", "terms.html", "404.html", "missing/page"]
+PAGES = ["", "pt-br/", "es/", "de/", "ja/", "ar/", "privacy.html", "terms.html", "refunds.html", "404.html", "missing/page"]
 SIZES = {"desktop": (1440, 900), "phone": (390, 844)}
 BAD = ["undefined", "NaN", "null", "—", "[object"]
 
@@ -51,13 +50,11 @@ def main() -> None:
     shots = Path(sys.argv[1]) if len(sys.argv) > 1 else None
     if shots:
         shots.mkdir(parents=True, exist_ok=True)
-    root = Path(tempfile.mkdtemp())
-    (root / "voxify-site").symlink_to(SITE)
     # Chrome opens many connections at once; the default queue of 5 resets some of them.
     http.server.ThreadingHTTPServer.request_queue_size = 128
-    server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(NoStore, directory=str(root)))
+    server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(NoStore, directory=str(SITE)))
     threading.Thread(target=server.serve_forever, daemon=True).start()
-    base = f"http://127.0.0.1:{server.server_address[1]}/voxify-site/"
+    base = f"http://127.0.0.1:{server.server_address[1]}/"
     problems: list[str] = []
 
     with sync_playwright() as pw:
@@ -115,8 +112,6 @@ def main() -> None:
             ctx.close()
         browser.close()
     server.shutdown()
-    (root / "voxify-site").unlink()
-    root.rmdir()
     print("\n".join(problems) if problems else "no problems found")
 
 
